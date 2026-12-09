@@ -1,0 +1,7 @@
+END-USER LICENSE AGREEMENT (EULA)
+Package: deploy_package (aiagency101.xyo)
+Copyright (c) 2026 LadbotOneLad. All Rights Reserved.
+
+1. GRANT OF LICENSE: You are granted a non-exclusive, non-transferable license to inspect, run, and verify the local software scripts and JSON manifests included in this package.
+2. RESTRICTIONS: Redistribution of modified artifacts must preserve existing cryptographic manifests and attribution notices.
+3. DISCLAIMER: Provided "AS IS" without warranty of any kind.

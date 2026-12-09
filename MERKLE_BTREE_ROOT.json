@@ -1,0 +1,117 @@
+{
+    "GeneratedUTC":  "2026-12-09T23:58:43.6290306Z",
+    "LicenseFile":  "EULA.txt",
+    "TotalLeaves":  35,
+    "MerkleDepth":  6,
+    "MerkleRoot":  "75e0b43366920c90c7dc6a9db7e68fb07c3d622d882339d28f795042de110898",
+    "BTreeOrder":  4,
+    "BTreeBuckets":  [
+                         {
+                             "BucketIndex":  0,
+                             "Keys":  [
+                                          "DEPLOY_HASH_MANIFEST.json",
+                                          "docker-compose.yml",
+                                          "Dockerfile"
+                                      ],
+                             "BucketHash":  "5c973273c6ce192ade4a0b0e4e04109a7654dd9b1b28d61f264f5401edf6b2f1"
+                         },
+                         {
+                             "BucketIndex":  1,
+                             "Keys":  [
+                                          "EULA.txt",
+                                          "node_C_carbon/chakra_14_aligned.json",
+                                          "node_C_carbon/kaitiaki_wa_box.json"
+                                      ],
+                             "BucketHash":  "35f445fcdc6f425a20e3b4551ac003fe6240a3d2b846fefa06c98ddfabc674db"
+                         },
+                         {
+                             "BucketIndex":  2,
+                             "Keys":  [
+                                          "node_C_carbon/ngapuhi_murri_11d_motion_nft.json",
+                                          "node_C_carbon/sha1296000_light_anchor.json",
+                                          "node_H_hydrogen/tetra_geometry.json"
+                                      ],
+                             "BucketHash":  "b69c2d82e7d60810dca0aaf236a25299437db91b3636db3f6e347918bbafa6d2"
+                         },
+                         {
+                             "BucketIndex":  3,
+                             "Keys":  [
+                                          "node_N_nitrogen/tenet_yinyang_247.json",
+                                          "node_O_oxygen/domain_minting_config.json",
+                                          "node_O_oxygen/domain_wallet_quorum_manifest.json"
+                                      ],
+                             "BucketHash":  "0e9c39f0e468edd4782ac34c831bf727f5445f1211b4249e11aa7db61521108f"
+                         },
+                         {
+                             "BucketIndex":  4,
+                             "Keys":  [
+                                          "node_O_oxygen/entropoly_r1_14lang_woven.json",
+                                          "node_O_oxygen/entropoly_r1_doctrine.json",
+                                          "node_O_oxygen/four_arts_elements_zodiac_state.json"
+                                      ],
+                             "BucketHash":  "129a5d4290176964f7f03cbf155724d57056e2429e12deb38ce72b22fe10b9d4"
+                         },
+                         {
+                             "BucketIndex":  5,
+                             "Keys":  [
+                                          "node_O_oxygen/full_genesis_hardhat_inventory.json",
+                                          "node_O_oxygen/github_repos_digital_assets_audit.json",
+                                          "node_O_oxygen/mandelbrot_julia_skymap.json"
+                                      ],
+                             "BucketHash":  "caf6833f0f3f11c0cefc38d39882aafbad7ddc9798a6650163c2c0ffe7ea2aeb"
+                         },
+                         {
+                             "BucketIndex":  6,
+                             "Keys":  [
+                                          "node_O_oxygen/monolith_quadrant_resonance.wav",
+                                          "node_O_oxygen/phi_markov_julia_teleport.json",
+                                          "node_O_oxygen/resonance_markov_3n7_state.json"
+                                      ],
+                             "BucketHash":  "b45ac2a07fc8abd9004b1fa04ca315db810270a281936218cb5a228854603e99"
+                         },
+                         {
+                             "BucketIndex":  7,
+                             "Keys":  [
+                                          "node_O_oxygen/robdoe_hardhat_clean_extraction.json",
+                                          "node_O_oxygen/sovereign_monolith_block.json",
+                                          "node_O_oxygen/trinity_witness_genesis_mint.json"
+                                      ],
+                             "BucketHash":  "9aebb1d98757d6ef0e8bd8b63aa6ca32be857b8685682885dad188c9ab367fe3"
+                         },
+                         {
+                             "BucketIndex":  8,
+                             "Keys":  [
+                                          "node_O_oxygen/zha_tron_rhythm_state.json",
+                                          "profile.ps1",
+                                          "renderers/render_nft.go"
+                                      ],
+                             "BucketHash":  "90691ee61ffdfc8e90cf6becc7b7aa02d5fbbb1e56a00e43059a744a86e92c76"
+                         },
+                         {
+                             "BucketIndex":  9,
+                             "Keys":  [
+                                          "renderers/render_nft.js",
+                                          "renderers/render_nft.ps1",
+                                          "renderers/render_nft.py"
+                                      ],
+                             "BucketHash":  "3785fd45c0deb9053e5305f75f66eb1c83c1a01b0d3fc1c2467d9086a16b22a4"
+                         },
+                         {
+                             "BucketIndex":  10,
+                             "Keys":  [
+                                          "renderers/render_nft.rs",
+                                          "renderers/render_nft.sh",
+                                          "renderers/RenderNft.cs"
+                                      ],
+                             "BucketHash":  "6bc32f97d1f081a83116e9e7ac12bfcfb556072e4adf77e2ff6b6e1b31e7587c"
+                         },
+                         {
+                             "BucketIndex":  11,
+                             "Keys":  [
+                                          "robdoe_pulse/AiAgency101_GlobalEntity.log",
+                                          "robdoe_pulse/pulse.log"
+                                      ],
+                             "BucketHash":  "66b965628269149da6a692cd378aa971ddd1421ee92462bc3908a43d7b224cb1"
+                         }
+                     ]
+}
