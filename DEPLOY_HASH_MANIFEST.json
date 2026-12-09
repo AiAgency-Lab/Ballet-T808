@@ -1,0 +1,199 @@
+{
+    "GeneratedUTC":  "2026-12-09T23:50:37.9314361Z",
+    "PackageRoot":  "C:\\SPACE\\deploy_package",
+    "FileCount":  32,
+    "Files":  [
+                  {
+                      "RelativePath":  "docker-compose.yml",
+                      "SizeBytes":  570,
+                      "SHA256":  "e2a75f9c82ff66a6121b5f12c59da9b167f38a553b2080e0f5fac906f1979940",
+                      "SHA512":  "1c245a185ff97e464b9c91fa45de4c4866f3d1240a68e5b973ea989855bb21aa1837736a74bb77812e3faa8b1d5de81214d5a34b5a995de49725177145018787"
+                  },
+                  {
+                      "RelativePath":  "Dockerfile",
+                      "SizeBytes":  145,
+                      "SHA256":  "7aa477e7bf1ee75ca64dccfc28f82acfd9cc319864adbdba719c372dccefcd78",
+                      "SHA512":  "13fe1e519f5252462f34199a66131d9849dba0a0eb003b52e869079d83e7fe444f64ab41bdd14bd63e4799901d9635615bd042c1d23875de51f3676a503cbc2c"
+                  },
+                  {
+                      "RelativePath":  "profile.ps1",
+                      "SizeBytes":  7188,
+                      "SHA256":  "2e540955533e961481605d8ccefc4d81fd9054ba1330ca432fdb27059f814ce7",
+                      "SHA512":  "e495b7f9fd30ad55e91602c67c52cf4899bb9457ea4ffee716f567a5021ab8bb7989867d73e3749ceccbae3ccb730081abacc14cfc1332e245c4b0f417503539"
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\chakra_14_aligned.json",
+                      "SizeBytes":  13151,
+                      "SHA256":  "eaa340297de343d6e1c2a8f67a5c0dc68b3024b6c027c7585b80e1e457351fcf",
+                      "SHA512":  "be6cbe699afdc2635a471a0941cf3c3a10119e99d3e1560e03f1c04759efd7fb6f779022c85c264fc6a4af69a15ab44e4700dc5052e960dc0315704c28210076"
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\kaitiaki_wa_box.json",
+                      "SizeBytes":  4827,
+                      "SHA256":  "128fce314e02d39d1fae56e768fd024ddcc1d9a405401c4f4d03a004d5a8d0e2",
+                      "SHA512":  "f597da80ec842d5d5ddefafd4c1681223414349399d4d89603f5df329f19636489a15f69e73be044de48b18e1f366085e11a84478543a99c3954c0a0271768d7"
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\ngapuhi_murri_11d_motion_nft.json",
+                      "SizeBytes":  6923,
+                      "SHA256":  "577b10921cb0a4eef33a73b5c9375cbf15ab8d4fffa2634a5d0e4d92793d62ba",
+                      "SHA512":  "78eb80cca011c34ca96791aaeb5d209df6070db11ca75b4248aaa7bc6791e1e2e221aac8fd38a8b76a01748683eb272ac4a563a1c955137746c15297ac141112"
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\sha1296000_light_anchor.json",
+                      "SizeBytes":  811,
+                      "SHA256":  "894297a250041cd78bd95875579caac07260a136ac86515539332db901541b47",
+                      "SHA512":  "f7e0f6f53f889700c1df4ebe8fe255ea0f1f9c99b6e54925841a6d3a1dd272d371847e786965a56f2c5ad048785a87d76114639559b22e44fdbb3dc8b4d1023a"
+                  },
+                  {
+                      "RelativePath":  "node_H_hydrogen\\tetra_geometry.json",
+                      "SizeBytes":  2359,
+                      "SHA256":  "b9690c3562f6413fb1643a7d3e629d4143d4b9d2cd45f946a6fe321744b68a17",
+                      "SHA512":  "2fdddbd79de28077963d412f89890e6eb87dd6d346f9ba72caf9f16258731aebd4cbb431627f64ece7e712bbd4327ac7068fff0ecafaba299400bbba26714ddf"
+                  },
+                  {
+                      "RelativePath":  "node_N_nitrogen\\tenet_yinyang_247.json",
+                      "SizeBytes":  3319,
+                      "SHA256":  "6a47597230ceb90dae087ba80b10c7f3c09d841e3a22dcab35c2873aea92c6f0",
+                      "SHA512":  "727bda63bb3da3b4d109303a740fdfb82aae5dfd5d94f82aed2817ae7e5f0126776458e2da4e6165d6605ceb82ee72f0486ab21fdb9becf5f714d3cfd3cbce80"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\domain_wallet_quorum_manifest.json",
+                      "SizeBytes":  1288,
+                      "SHA256":  "2ae877aa095d46b27d360ea4cc36d8413b0f8fa1198bb9c8e4ed04896b25b5d5",
+                      "SHA512":  "bd907a7cc83fc5a77383c95be2cb44f84d83c29c3e992c84daa0e066db107060ef3cc3e8ba3c24e206c6eabde463798e3de6082c153a433641ca026d9ea15829"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\entropoly_r1_14lang_woven.json",
+                      "SizeBytes":  6839,
+                      "SHA256":  "3593afe578d8a2a98d1a5ddb2152780dcfc736332976f3569e2d90cf6c2bc03b",
+                      "SHA512":  "001fa18d2144d45e6fb612f6ac91291e21fdbac7ba023ee58e3eff08553758bfebfe8e6434de036c37dd12d2778e532abe73df5727bdce3d374da80c82319011"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\entropoly_r1_doctrine.json",
+                      "SizeBytes":  10030,
+                      "SHA256":  "68648131ec8d21a325b4d51430180bef60a9c66745f83c4baecee87c566ed840",
+                      "SHA512":  "26545a0e10347adb46dc6e575211431f6c5a26d542705fc148b82fc5a8dbff5d9e4eac77822998f257976cf5ed14e4986bae8be1cea37393696dc68f0d7bfd21"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\four_arts_elements_zodiac_state.json",
+                      "SizeBytes":  4021,
+                      "SHA256":  "74484aa9e40ef943e06761aa416865a3d134633aa9d531ce839c61767ffc79ce",
+                      "SHA512":  "0ba8f32c6523c29f9c96c27d573234775c4fe1102968911e015f0d3155638aacc2a53733b92a0e831419477677446ec57ea0707f36be03c824978fe00b400534"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\full_genesis_hardhat_inventory.json",
+                      "SizeBytes":  4742,
+                      "SHA256":  "3a2bd2646e6aa9f6df621658d8b5f200226b43b816fa73c0fdc9c37f7494910b",
+                      "SHA512":  "ca002a4e3967a80f3fdb906b05b12e24195ff48f055f003042114fce4c18b92b73a25467949eee08c32d56c629ca027ff63433b2c65a1291097af10d375c385c"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\github_repos_digital_assets_audit.json",
+                      "SizeBytes":  109354,
+                      "SHA256":  "227811c1ca8ee2f31f1725da0da38f7bba39e6e76aaea20f80529d599698d0a7",
+                      "SHA512":  "e87f8988dac425f4ed497b77f7d1826e47840b05cc62a43e07abb5a7079bb2e905ff1ff7e9fc94bf227dd1f575d4e9082d9cd260ca4c016978df63c76c5b24b1"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\mandelbrot_julia_skymap.json",
+                      "SizeBytes":  3513,
+                      "SHA256":  "3ed4840a99751186f3e1b54855f16eb6e961be2857f5bf838d92d1a6924ee7bb",
+                      "SHA512":  "bd39d87e11ac7727036c1320c8c13b675957e378191decfe75ac0116ffed747a9b2d75a87ef3b4c99507a8da598fe39a16b12265e70f3eb6d0bf077c82dfe39b"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\monolith_quadrant_resonance.wav",
+                      "SizeBytes":  176444,
+                      "SHA256":  "29609d6ec2be644e13fcb48b9d29c170804c8aff4cc7a1f6538cdf9782340298",
+                      "SHA512":  "9a29be70831c6f7a8b0af811b96d6516db552444bd8bd31797fb979861df9504136d6d054be3d0ed221617c56150d0fcfcd1ddd175bddc5e2b541feaca2c3bab"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\phi_markov_julia_teleport.json",
+                      "SizeBytes":  16243,
+                      "SHA256":  "5aab3628d6c59e4935e40808663ed5d0a2e4d7b9679150123e468d4fa5e2e599",
+                      "SHA512":  "bea40aa481c732d2171c62422b49b34032e19e04a2048861a15c5ff807d65e1c049fc4ee7e461399619f11d29ab8473637183b740b3dccbaa3b2ec6fcf3c9b80"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\resonance_markov_3n7_state.json",
+                      "SizeBytes":  14702,
+                      "SHA256":  "2e5deb7314d8e52761d13a0dcc5773310fb09a2c3cf3be6f8bcd9684f7a0e463",
+                      "SHA512":  "dac61d5329003664577b3a9de350ed96e3497d68d5eb00f3163576be431cb5872a4a86aa576b40cdc57572a4d485ee50fe38dbf9ebe3dac52ee87745b1fe815b"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\robdoe_hardhat_clean_extraction.json",
+                      "SizeBytes":  5593,
+                      "SHA256":  "ccbc2006c32015a18f9cd3cc031023e7dee9dc3a6f58c556234a8280fbb54db9",
+                      "SHA512":  "34c4ebaf8fcb024454bc3c4042dff7994773fa8a2a39e0bd921b612c462e60914cab5b2752fc77bb1be6006b28300692a5c82f0b7921f31a992f779e160cc6db"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\sovereign_monolith_block.json",
+                      "SizeBytes":  3717,
+                      "SHA256":  "2fac9441447e338f193123e3210049ba2258d80cafa5bfb39d64f1c465de8f30",
+                      "SHA512":  "c7f4e89f6c736cd51e8582ee40796fa7bd75f46b20d25ad930686c5a4f45fed6fef044d9172b98e591a8d7229677426dcaf09c7d2bd948d8c5cf2c491d3cce5f"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\trinity_witness_genesis_mint.json",
+                      "SizeBytes":  1897,
+                      "SHA256":  "72f043fcce281e7601f31f6aef10a57ca0c2ec43b8bc09d8710dfd15b0c2e2cf",
+                      "SHA512":  "278ce0ece95b04bac5aa15c908ee4a4bc824a471fd4a8c13d2934c8f10156586ae64ee66b1e7d6ddf74b4fa4f46a439b6a1e8ce2506d6d7dbd734bc350c25722"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\zha_tron_rhythm_state.json",
+                      "SizeBytes":  8814,
+                      "SHA256":  "8a56ac99aefe42ccc178b0a555191cc5ece195cdc021224d0f92f44ba97adede",
+                      "SHA512":  "ff8fce630e43f37d0985686754aed169d31360111765c5d8fbf1861983fd91de50b5e14c0a1709ba3c01e05f612b6d644caa0b4ead7780579ef2c2bf85166120"
+                  },
+                  {
+                      "RelativePath":  "renderers\\RenderNft.cs",
+                      "SizeBytes":  854,
+                      "SHA256":  "c00aec82ec67c317c93741eef33c0bc5da554b302770ccb752770b7812892eea",
+                      "SHA512":  "c38564e134e8c89fcee982ae20e315f849a9f7c208e773052ece6989ca04a1a3700c4371c5ea6e7a3d9f44c1aabe342d2a93d4e4fb80dfac8d3cbf62e6fa29d0"
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.go",
+                      "SizeBytes":  740,
+                      "SHA256":  "8f6b242f0baf5d86528f41d015fb48f9018a6e2ca1bd10929476a61b4191cbaa",
+                      "SHA512":  "420ae578ffb9460773940afd7dd6ac5c1e26aa38ef5e158227dac2c8974d121ff0478b13b79de63c5f6d5885bed2d36729d1525a2c65d87de1bd16cf771df63f"
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.js",
+                      "SizeBytes":  480,
+                      "SHA256":  "3dc4fa0d9d590ce103a69b0671ab6ca2fcdb94d5e22b1fc9f7aa4b3608f065c6",
+                      "SHA512":  "296155fe280e4fac400e144e132af78523540deb1cbf727a064ce915f59de09309832ef8e898a2c174e4c36d094bd4e7415df36443d90177213963aff012478c"
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.ps1",
+                      "SizeBytes":  360,
+                      "SHA256":  "d2ec68ade61f48e9cc3e39f42fb3d4ed54f8638f6b7ed1555f6083b5fe784978",
+                      "SHA512":  "60bb190a407fc27bf0c1826336e99e06efd270bee25c5ca66ec84f0e7bc8c84c5a34035f0bad24780dd64c18e90862f3131a78ef41b3afc82a1c5b371a2d7cda"
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.py",
+                      "SizeBytes":  425,
+                      "SHA256":  "36d2430a4d245f4c582209f901ab8c012ee89ee39916789b02568c7d110562fe",
+                      "SHA512":  "51c5061e39482a4deb19310a6bb0dbedf1feb1e3b6aab140a4544b3901c7ef914acf1e6b52ae099b77f2e855723d0a5330210116f0eefe6125230073c13ab355"
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.rs",
+                      "SizeBytes":  697,
+                      "SHA256":  "013ed9e96513f904e0d657cd966b9470fa58004dca4658e21fb3934f6aa2f2fc",
+                      "SHA512":  "613c8745c0bda93c154d0a3986cfef38587dcd0413c79037287a6de54935d87f25782f0a39e13b06b5805bbce3bfe4885f55eac16be25c32054059d5f7a47ea1"
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.sh",
+                      "SizeBytes":  348,
+                      "SHA256":  "5f4a802d02bb2ced8bb81228feea695b211b1ed2004886263c86b0a5f3a9def0",
+                      "SHA512":  "7a9cd5dc17dc88b3dfdc245b2722ff64c801132073dce54b285726898bc3cc9623c65be983e3e5c1f328bca374ab6d615ea9b4e7f70e4f37c8804f1dccd01e88"
+                  },
+                  {
+                      "RelativePath":  "robdoe_pulse\\AiAgency101_GlobalEntity.log",
+                      "SizeBytes":  145,
+                      "SHA256":  "59e1ec850dc8799b3961107067fcfb91bf4a6b88e5d3e40408d083966f010635",
+                      "SHA512":  "e44690b58b8de1374751465d4a7363772659ea9d970dfb82a793448dea7b3cda500e129911669b194644c8c78d17606f7504d254a49df9d0bfbb0f3121416d12"
+                  },
+                  {
+                      "RelativePath":  "robdoe_pulse\\pulse.log",
+                      "SizeBytes":  423,
+                      "SHA256":  "54e38377e10c426ab3a488c00835068d16610c122b061e082a35ae6bcc6f6a86",
+                      "SHA512":  "c857b3d1bb61e299b3f769e844dc14a3d030cd18dceed88a1b7cb092458f8e70de29b47690863c9d2951cd2137f947d09c32a47a9336477b4fc93fb7d7236f4a"
+                  }
+              ]
+}
