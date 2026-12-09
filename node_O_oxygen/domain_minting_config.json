@@ -1,0 +1,20 @@
+{
+    "UpdatedUTC":  "2026-12-09T23:53:54.8103189Z",
+    "Domain":  "aiagency101.xyo",
+    "AutoMintDns":  true,
+    "Web3AlwaysMinted":  true,
+    "Wallets":  [
+                    {
+                        "Address":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                        "Type":  "Self-custody wallet"
+                    },
+                    {
+                        "Address":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                        "Type":  "Self-custody wallet"
+                    },
+                    {
+                        "Address":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                        "Type":  "Custody Lite Wallet"
+                    }
+                ]
+}
