@@ -1,0 +1,62 @@
+{
+    "System":  "SOVEREIGN_MONOLITH_BLOCK",
+    "TimestampUtc":  "2026-12-09T22:51:38.1331382Z",
+    "LuhnSerial":  "202612092251386",
+    "MerkleRoot256":  "3b3e97c206d5a3d47eedc0b78b3392b1ccca51007be9b7924eac01db9865e48f",
+    "MerkleBranchL":  "79428e02dce23926a961bd1f5eac2ff65cee2036a105c06ab0120da573bd1b47",
+    "MerkleBranchR":  "eda88ef56ddee26363c8b04cadaacabf5c5b61c246c880ba0a9baaf117731eac",
+    "MerkleLeaves":  [
+                         {
+                             "name":  "QUAD_1_WUSHU_EARTH",
+                             "hash":  "e51b9a50cc2bf4a7aa7303422bc5bdd4f10eb7ec505e4a031ae9ea36456ec64c"
+                         },
+                         {
+                             "name":  "QUAD_2_TAICHI_WIND",
+                             "hash":  "1e54ca3036d29ddd394293c7a6338a2986f78b07d307f67c3122d4139fd97020"
+                         },
+                         {
+                             "name":  "QUAD_3_REIKI_WATER",
+                             "hash":  "119e4711b986fec38ab815f39835628cfec77c84a1170729c9d07d4f158edebd"
+                         },
+                         {
+                             "name":  "QUAD_4_QIGONG_FIRE",
+                             "hash":  "25071cdb879384c9380763df83a934dd75676b27d52716c031f5c0a4395533fe"
+                         }
+                     ],
+    "AudioArtifact":  {
+                          "Path":  "C:\\SPACE\\deploy_package\\node_O_oxygen\\monolith_quadrant_resonance.wav",
+                          "Sha512":  "9a29be70831c6f7a8b0af811b96d6516db552444bd8bd31797fb979861df9504136d6d054be3d0ed221617c56150d0fcfcd1ddd175bddc5e2b541feaca2c3bab",
+                          "FreqsHz":  [
+                                          432,
+                                          486,
+                                          540,
+                                          648
+                                      ]
+                      },
+    "BftQuorum":  {
+                      "Votes":  "4/4 (100% \u003e 66%)",
+                      "Attestations":  [
+                                           {
+                                               "validator":  "NODE_C_CARBON",
+                                               "voted_yes":  true,
+                                               "sig_hmac":  "f64c28d37f5f01a96b3f9ed4f8a743d7c08c6cf6aed419bca69b886e25ad0306"
+                                           },
+                                           {
+                                               "validator":  "NODE_O_OXYGEN",
+                                               "voted_yes":  true,
+                                               "sig_hmac":  "848f70f1a7481965c6f8441408e4328fb7a1dc4c7cae8ce445ec0d27d1d04744"
+                                           },
+                                           {
+                                               "validator":  "NODE_N_NITROGEN",
+                                               "voted_yes":  true,
+                                               "sig_hmac":  "fd19703785df7216114cd0ab2655e560a058a71590c0ff387383b2d5d9fed286"
+                                           },
+                                           {
+                                               "validator":  "NODE_H_HYDROGEN",
+                                               "voted_yes":  true,
+                                               "sig_hmac":  "e0d2c5c02f8bd17bcb2d3f2d68ba9813ef2ab5159212aad9b45d33ed71be1695"
+                                           }
+                                       ]
+                  },
+    "OperatorHmac256":  "07123dc7c6dd5e736aceb1d654e9b1cf134c5133f43d556ed7635efdce917bf0"
+}

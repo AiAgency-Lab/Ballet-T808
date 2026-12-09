@@ -1,0 +1,75 @@
+{
+    "System":  "FULL_GENESIS_MINT_AND_HARDHAT_ASSET_INVENTORY",
+    "TimestampUtc":  "2026-12-09T22:59:18.1921048Z",
+    "Repositories":  [
+                         {
+                             "repo":  "LadbotOneLad/genesis_mint",
+                             "total_files":  26,
+                             "sol_count":  4,
+                             "script_count":  15,
+                             "json_count":  1,
+                             "contracts":  [
+                                               {
+                                                   "file":  "contracts\\FullyOnChainSovereign.sol",
+                                                   "declarations":  [
+                                                                        "contract FullyOnChainSovereign"
+                                                                    ],
+                                                   "standards":  "ERC-721, ERC-1155",
+                                                   "bytes":  1557,
+                                                   "sha256":  "6dc5780991df15810aef51147b4f42c389f14663ec909a7558b4e144ba19669e"
+                                               },
+                                               {
+                                                   "file":  "contracts\\SovereignDomain.sol",
+                                                   "declarations":  [
+                                                                        "contract SovereignDomain",
+                                                                        "contract address"
+                                                                    ],
+                                                   "standards":  "ERC-721",
+                                                   "bytes":  1446,
+                                                   "sha256":  "63a81d80eafcee3c26c44aa6952dc886d9ece8fb0d29631721877017a480974c"
+                                               },
+                                               {
+                                                   "file":  "contracts\\SovereignLiquidityVault.sol",
+                                                   "declarations":  [
+                                                                        "contract SovereignLiquidityVault"
+                                                                    ],
+                                                   "standards":  "VAULT/MULTIPLIER",
+                                                   "bytes":  1234,
+                                                   "sha256":  "dbf1e895f071f84bf7113a653e7d90d12951fad9c1c65c9f1ee33fcf59f183f8"
+                                               },
+                                               {
+                                                   "file":  "contracts\\TotalOnChainCore.sol",
+                                                   "declarations":  [
+                                                                        "contract TotalOnChainCore"
+                                                                    ],
+                                                   "standards":  "CUSTOM",
+                                                   "bytes":  1371,
+                                                   "sha256":  "be129f0e6f3cb10ba3c2a90eb49821adf709201dcd1da5e01032d385300cf175"
+                                               }
+                                           ],
+                             "addresses_0x":  [
+                                                  "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+                                                  "0x3a7317b5513417cb08a6cb973b79e758fcbfeee5",
+                                                  "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11"
+                                              ]
+                         },
+                         {
+                             "repo":  "LadbotOneLad/robdoeHardHat",
+                             "total_files":  0,
+                             "sol_count":  0,
+                             "script_count":  0,
+                             "json_count":  0,
+                             "contracts":  [
+
+                                           ],
+                             "addresses_0x":  [
+
+                                              ]
+                         }
+                     ],
+    "AllUnique0x":  [
+                        "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+                        "0x3a7317b5513417cb08a6cb973b79e758fcbfeee5",
+                        "0x912Ca5fa7E73146E62A48A372f9Fe9517E4b6a11"
+                    ]
+}

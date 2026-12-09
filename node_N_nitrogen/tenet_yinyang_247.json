@@ -1,0 +1,75 @@
+﻿{
+    "Architecture":  "DUAL_TENET_YIN_YANG_24_7",
+    "ElementNode":  "NITROGEN (N) // OCTA",
+    "Location":  "Hobart, Tasmania, Australia",
+    "CycleNumber":  1,
+    "DnsPerimeter":  {
+                         "Applied":  true,
+                         "Reason":  "Locked",
+                         "Adapter":  "Wi-Fi",
+                         "InterfaceIndex":  21,
+                         "Servers":  [
+                                         "1.1.1.1",
+                                         "1.0.0.1"
+                                     ]
+                     },
+    "DailyArcSeconds":  1296000,
+    "WeeklyArcSeconds":  9072000,
+    "WeeklySeconds":  604800,
+    "ArcsPerSecond":  15,
+    "LightMetersPerArcSec":  231.321341,
+    "YangForwardRoot512":  "f2aae6b71f4ec93583f5ebd98901dfef6b4f7faa6202291873a121935efde4f7165faa0aa61dad1e2807bceb64b866d714e89f9505233179302a79f581825d58",
+    "YinInvertedRoot512":  "0a8533da28df892b2e6e6638537d6878a3ce123c74b4e99a0a195e46fe8ecd74acb561b04b44b4923effdb1da6da35f3bd03fba6a96543927eed58e37c8c1bc0",
+    "PincerEquilibriumSha256":  "aab0039f9abff97e0ad137a1861e708ec898e2080ece994cb056d0ace8c524c9",
+    "PincerChecks":  [
+                         {
+                             "Day":  1,
+                             "YangSec":  86400,
+                             "YinSec":  604800,
+                             "SumSec":  691200,
+                             "PincerLocked":  true
+                         },
+                         {
+                             "Day":  2,
+                             "YangSec":  172800,
+                             "YinSec":  518400,
+                             "SumSec":  691200,
+                             "PincerLocked":  true
+                         },
+                         {
+                             "Day":  3,
+                             "YangSec":  259200,
+                             "YinSec":  432000,
+                             "SumSec":  691200,
+                             "PincerLocked":  true
+                         },
+                         {
+                             "Day":  4,
+                             "YangSec":  345600,
+                             "YinSec":  345600,
+                             "SumSec":  691200,
+                             "PincerLocked":  true
+                         },
+                         {
+                             "Day":  5,
+                             "YangSec":  432000,
+                             "YinSec":  259200,
+                             "SumSec":  691200,
+                             "PincerLocked":  true
+                         },
+                         {
+                             "Day":  6,
+                             "YangSec":  518400,
+                             "YinSec":  172800,
+                             "SumSec":  691200,
+                             "PincerLocked":  true
+                         },
+                         {
+                             "Day":  7,
+                             "YangSec":  604800,
+                             "YinSec":  86400,
+                             "SumSec":  691200,
+                             "PincerLocked":  true
+                         }
+                     ]
+}

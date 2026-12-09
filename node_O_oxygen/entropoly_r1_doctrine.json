@@ -1,0 +1,173 @@
+﻿{
+    "Doctrine":  "RECURSION DOCTRINE // ENTROPOLY-R1",
+    "ElementNode":  "OXYGEN (O) // CUBE",
+    "Location":  "Hobart, Tasmania, Australia",
+    "Field0Sha512":  "b4d3b625e847bd88e7c751c4fd59f6b1a10b4b189b5ca273e12b4ec5763c0aa22426c784fb833512ffe97bba7d2809d96ea5d8f4cb9ce3eee91a31f7c56bd2f3",
+    "State1Sha512":  "f6c16092736aed649e2233a1b3b6a274478e222e117c128da1b07dc7fdb1cab5a4c60d6eb04ff5cd4c56ecb71a262ae09cc8c3b55411069f41f61c48b477ded3",
+    "AttractorState128":  "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "AttractorStabilized":  true,
+    "StabilizedAtStep":  16,
+    "FixedMetaEntropyBits":  0,
+    "RecursionTrace":  [
+                           {
+                               "Step":  1,
+                               "RetainedSymbols":  122,
+                               "LostSymbols":  6,
+                               "SurvivalRatio":  0.953125,
+                               "StateEntropyBits":  3.92399199,
+                               "MetaEntropyBits":  3.83024199,
+                               "EntropySigSha256":  "f8cce66763fdf15784f4dd194f667bcc61d80618e447280e6ccddb5ad971a09a",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  2,
+                               "RetainedSymbols":  120,
+                               "LostSymbols":  8,
+                               "SurvivalRatio":  0.9375,
+                               "StateEntropyBits":  3.83024199,
+                               "MetaEntropyBits":  3.67853096,
+                               "EntropySigSha256":  "18673a16e42711a4ff3393cdfa829ce765933d573164e8aa7ef3ef9e9e950e23",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  3,
+                               "RetainedSymbols":  120,
+                               "LostSymbols":  8,
+                               "SurvivalRatio":  0.9375,
+                               "StateEntropyBits":  3.67853096,
+                               "MetaEntropyBits":  3.48972334,
+                               "EntropySigSha256":  "5bd2ab5738dda8b58911ac33e9b98c4dbfb04940fb99265c48222f2457302fb8",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  4,
+                               "RetainedSymbols":  116,
+                               "LostSymbols":  12,
+                               "SurvivalRatio":  0.90625,
+                               "StateEntropyBits":  3.48972334,
+                               "MetaEntropyBits":  3.21431993,
+                               "EntropySigSha256":  "e5d187e0478d0ac8d362121a08995683839b99ea9a1bde1c90263ad374585055",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  5,
+                               "RetainedSymbols":  119,
+                               "LostSymbols":  9,
+                               "SurvivalRatio":  0.929688,
+                               "StateEntropyBits":  3.21431993,
+                               "MetaEntropyBits":  2.9509267,
+                               "EntropySigSha256":  "6f72facffdc68e9b1d2aadffff5e21934534caa87999c6fda3f819a5e4ec6fe0",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  6,
+                               "RetainedSymbols":  120,
+                               "LostSymbols":  8,
+                               "SurvivalRatio":  0.9375,
+                               "StateEntropyBits":  2.9509267,
+                               "MetaEntropyBits":  2.69034898,
+                               "EntropySigSha256":  "c9d356ccaed7b7cf67defb44025cefdfa2a4338142c77eabc05e5ae03fd68bb3",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  7,
+                               "RetainedSymbols":  124,
+                               "LostSymbols":  4,
+                               "SurvivalRatio":  0.96875,
+                               "StateEntropyBits":  2.69034898,
+                               "MetaEntropyBits":  2.5239408,
+                               "EntropySigSha256":  "41ef068eee3b373f6d7baa5d0c6330359130383bfc278eaf3dae244dac7c6dcd",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  8,
+                               "RetainedSymbols":  124,
+                               "LostSymbols":  4,
+                               "SurvivalRatio":  0.96875,
+                               "StateEntropyBits":  2.5239408,
+                               "MetaEntropyBits":  2.35457416,
+                               "EntropySigSha256":  "276e8ab1022b189dfb9f7a99a28dbaf5cc8a02ded42f386dbb600bd12120ac07",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  9,
+                               "RetainedSymbols":  119,
+                               "LostSymbols":  9,
+                               "SurvivalRatio":  0.929688,
+                               "StateEntropyBits":  2.35457416,
+                               "MetaEntropyBits":  2.04585294,
+                               "EntropySigSha256":  "fc7d1a3ce45a5b07461ce68f1f5527e726f8d5628b0abdc1cc2a376aa4d56924",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  10,
+                               "RetainedSymbols":  117,
+                               "LostSymbols":  11,
+                               "SurvivalRatio":  0.914062,
+                               "StateEntropyBits":  2.04585294,
+                               "MetaEntropyBits":  1.6767519,
+                               "EntropySigSha256":  "4973c4d130c0e88a98ce6da9435d846c202cebddf1e5fdfe0d4296d67f1a691b",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  11,
+                               "RetainedSymbols":  123,
+                               "LostSymbols":  5,
+                               "SurvivalRatio":  0.960938,
+                               "StateEntropyBits":  1.6767519,
+                               "MetaEntropyBits":  1.45910418,
+                               "EntropySigSha256":  "21c97cfee7227483532d3f1d65c3461d07a81e3491332b45df2f736cbb08132c",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  12,
+                               "RetainedSymbols":  118,
+                               "LostSymbols":  10,
+                               "SurvivalRatio":  0.921875,
+                               "StateEntropyBits":  1.45910418,
+                               "MetaEntropyBits":  1.09270137,
+                               "EntropySigSha256":  "dc034281189bb347a689b6d3837813212c23a77c213f614b79ce65d5ce1bf5b8",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  13,
+                               "RetainedSymbols":  122,
+                               "LostSymbols":  6,
+                               "SurvivalRatio":  0.953125,
+                               "StateEntropyBits":  1.09270137,
+                               "MetaEntropyBits":  0.83282501,
+                               "EntropySigSha256":  "86fe29c56a57da39c3c771a89b5b6c7f64025799b84291c1a71f7d47a116a10e",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  14,
+                               "RetainedSymbols":  118,
+                               "LostSymbols":  10,
+                               "SurvivalRatio":  0.921875,
+                               "StateEntropyBits":  0.83282501,
+                               "MetaEntropyBits":  0.44886449,
+                               "EntropySigSha256":  "56616f457fbdf2e3a3698996b3f3153a91fcd09cd456ed09fba1d0b73b86d302",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  15,
+                               "RetainedSymbols":  116,
+                               "LostSymbols":  12,
+                               "SurvivalRatio":  0.90625,
+                               "StateEntropyBits":  0.44886449,
+                               "MetaEntropyBits":  0,
+                               "EntropySigSha256":  "078b7f7f66f59f0834dd4c476e3f4853628919347e20ed9af603f11b28de3cd0",
+                               "AttractorLocked":  false
+                           },
+                           {
+                               "Step":  16,
+                               "RetainedSymbols":  128,
+                               "LostSymbols":  0,
+                               "SurvivalRatio":  1,
+                               "StateEntropyBits":  0,
+                               "MetaEntropyBits":  0,
+                               "EntropySigSha256":  "bd9ea6ce81e935f8ffacb32e267d1a3d0916ccf286b9e6802dab077af0b5947d",
+                               "AttractorLocked":  true
+                           }
+                       ]
+}

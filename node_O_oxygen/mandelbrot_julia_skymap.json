@@ -1,0 +1,74 @@
+{
+    "System":  "MANDELBROT_JULIA_SOUTHERN_SKY_OPHIUCHUS_MAP",
+    "AstronomyNote":  "Ophiuchus does not enter Earth\u0027s atmosphere; the Sun passes through Ophiuchus along the ecliptic roughly Nov 30 to Dec 18 each year.",
+    "ElementNode":  "OXYGEN (O) // CUBE",
+    "Location":  "Beverly Hills, NSW, Australia",
+    "ComplexParamC":  {
+                          "Real":  -0.373,
+                          "Imag":  0
+                      },
+    "NormalizedEnergyRatio":  1,
+    "GridPointsPerSet":  441,
+    "JuliaBoundedCount":  191,
+    "SkyMarkers":  [
+                       {
+                           "Star":  "CANOPUS (Alpha Carinae)",
+                           "Constellation":  "Carina",
+                           "Note":  "Southern navigation anchor",
+                           "Z0r":  -0.35,
+                           "Z0i":  0.25
+                       },
+                       {
+                           "Star":  "ACRUX (Alpha Crucis)",
+                           "Constellation":  "Crux",
+                           "Note":  "Southern Cross base star",
+                           "Z0r":  0.15,
+                           "Z0i":  -0.45
+                       },
+                       {
+                           "Star":  "MIMOSA (Beta Crucis)",
+                           "Constellation":  "Crux",
+                           "Note":  "Eastern arm of Cross",
+                           "Z0r":  0.4,
+                           "Z0i":  -0.2
+                       },
+                       {
+                           "Star":  "GACRUx (Gamma Crucis)",
+                           "Constellation":  "Crux",
+                           "Note":  "Top star of Southern Cross",
+                           "Z0r":  0.15,
+                           "Z0i":  0.1
+                       },
+                       {
+                           "Star":  "RASALHAGUE (Alpha Oph)",
+                           "Constellation":  "Ophiuchus",
+                           "Note":  "13th ecliptic crossing (Nov 30-Dec 18 Sun path)",
+                           "Z0r":  -0.1,
+                           "Z0i":  0.45
+                       }
+                   ],
+    "StarfieldRows":  [
+                          ".....................",
+                          ".....................",
+                          ".....................",
+                          ".........###.........",
+                          ".......#######.......",
+                          ".....**#######**.....",
+                          "...###############...",
+                          "...###############...",
+                          ".###################.",
+                          ".###################.",
+                          "#####################",
+                          ".###################.",
+                          ".###################.",
+                          "...###############...",
+                          "...###############...",
+                          ".....**#######**.....",
+                          ".......#######.......",
+                          ".........###.........",
+                          ".....................",
+                          ".....................",
+                          "....................."
+                      ],
+    "SkyDigestSha512":  "844578c9fcacb910b8bb81d1dad463d063c92a2a8acd8cb12d3a898151a7072d8a86d66e6994076f29a3ba39943b0449e3ea618255d00a9fb571baf0e2d154a1"
+}

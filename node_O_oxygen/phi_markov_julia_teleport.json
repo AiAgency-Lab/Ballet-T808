@@ -1,0 +1,365 @@
+{
+    "System":  "PHI_MARKOV_JULIA_TELEPORT_ART",
+    "ContainerDoctrine":  "護 Kaitiaki-Core // 和 Whakakotahi Mauri",
+    "ElementNode":  "OXYGEN (O) // CUBE",
+    "Location":  "Beverly Hills, NSW, Australia",
+    "GoldenRatioPhi":  1.6180339887,
+    "GoldenAngleRad":  2.3999632297,
+    "JuliaParamC":  {
+                        "Real":  -0.72126563,
+                        "Imag":  0.11689327
+                    },
+    "MarkovSteps":  36,
+    "Portals":  [
+                    {
+                        "StateId":  0,
+                        "Label":  "PORTAL_PHI_0",
+                        "Re":  0.72,
+                        "Im":  0
+                    },
+                    {
+                        "StateId":  1,
+                        "Label":  "PORTAL_PHI_1",
+                        "Re":  -0.470728,
+                        "Im":  0.431226
+                    },
+                    {
+                        "StateId":  2,
+                        "Label":  "PORTAL_PHI_2",
+                        "Re":  0.049485,
+                        "Im":  -0.563862
+                    },
+                    {
+                        "StateId":  3,
+                        "Label":  "PORTAL_PHI_3",
+                        "Re":  0.438076,
+                        "Im":  0.571393
+                    },
+                    {
+                        "StateId":  4,
+                        "Label":  "PORTAL_PHI_4",
+                        "Re":  -0.628631,
+                        "Im":  -0.111196
+                    },
+                    {
+                        "StateId":  5,
+                        "Label":  "PORTAL_PHI_5",
+                        "Re":  0.47759,
+                        "Im":  -0.303804
+                    }
+                ],
+    "TeleportTrace":  [
+                          {
+                              "Step":  1,
+                              "FromState":  0,
+                              "ToState":  1,
+                              "Portal":  "PORTAL_PHI_1",
+                              "Re":  -0.33364,
+                              "Im":  -0.09443
+                          },
+                          {
+                              "Step":  2,
+                              "FromState":  1,
+                              "ToState":  4,
+                              "Portal":  "PORTAL_PHI_4",
+                              "Re":  -0.63085,
+                              "Im":  0.01049
+                          },
+                          {
+                              "Step":  3,
+                              "FromState":  4,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.31822,
+                              "Im":  -0.09062
+                          },
+                          {
+                              "Step":  4,
+                              "FromState":  3,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.29663,
+                              "Im":  -0.12291
+                          },
+                          {
+                              "Step":  5,
+                              "FromState":  3,
+                              "ToState":  0,
+                              "Portal":  "PORTAL_PHI_0",
+                              "Re":  -0.42609,
+                              "Im":  -0.04128
+                          },
+                          {
+                              "Step":  6,
+                              "FromState":  0,
+                              "ToState":  0,
+                              "Portal":  "PORTAL_PHI_0",
+                              "Re":  -0.41748,
+                              "Im":  -0.07176
+                          },
+                          {
+                              "Step":  7,
+                              "FromState":  0,
+                              "ToState":  1,
+                              "Portal":  "PORTAL_PHI_1",
+                              "Re":  -0.30625,
+                              "Im":  0.08295
+                          },
+                          {
+                              "Step":  8,
+                              "FromState":  1,
+                              "ToState":  2,
+                              "Portal":  "PORTAL_PHI_2",
+                              "Re":  -0.31341,
+                              "Im":  -0.10639
+                          },
+                          {
+                              "Step":  9,
+                              "FromState":  2,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.29815,
+                              "Im":  -0.12554
+                          },
+                          {
+                              "Step":  10,
+                              "FromState":  3,
+                              "ToState":  4,
+                              "Portal":  "PORTAL_PHI_4",
+                              "Re":  -0.64009,
+                              "Im":  -0.00836
+                          },
+                          {
+                              "Step":  11,
+                              "FromState":  4,
+                              "ToState":  5,
+                              "Portal":  "PORTAL_PHI_5",
+                              "Re":  -0.34655,
+                              "Im":  -0.09126
+                          },
+                          {
+                              "Step":  12,
+                              "FromState":  5,
+                              "ToState":  0,
+                              "Portal":  "PORTAL_PHI_0",
+                              "Re":  -0.42349,
+                              "Im":  -0.05394
+                          },
+                          {
+                              "Step":  13,
+                              "FromState":  0,
+                              "ToState":  1,
+                              "Portal":  "PORTAL_PHI_1",
+                              "Re":  -0.2973,
+                              "Im":  0.08457
+                          },
+                          {
+                              "Step":  14,
+                              "FromState":  1,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.27828,
+                              "Im":  -0.09732
+                          },
+                          {
+                              "Step":  15,
+                              "FromState":  3,
+                              "ToState":  4,
+                              "Portal":  "PORTAL_PHI_4",
+                              "Re":  -0.62471,
+                              "Im":  -0.01305
+                          },
+                          {
+                              "Step":  16,
+                              "FromState":  4,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.31863,
+                              "Im":  -0.09235
+                          },
+                          {
+                              "Step":  17,
+                              "FromState":  3,
+                              "ToState":  4,
+                              "Portal":  "PORTAL_PHI_4",
+                              "Re":  -0.6283,
+                              "Im":  0.00461
+                          },
+                          {
+                              "Step":  18,
+                              "FromState":  4,
+                              "ToState":  2,
+                              "Portal":  "PORTAL_PHI_2",
+                              "Re":  -0.25502,
+                              "Im":  -0.13041
+                          },
+                          {
+                              "Step":  19,
+                              "FromState":  2,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.2944,
+                              "Im":  -0.13802
+                          },
+                          {
+                              "Step":  20,
+                              "FromState":  3,
+                              "ToState":  4,
+                              "Portal":  "PORTAL_PHI_4",
+                              "Re":  -0.6454,
+                              "Im":  -0.01169
+                          },
+                          {
+                              "Step":  21,
+                              "FromState":  4,
+                              "ToState":  5,
+                              "Portal":  "PORTAL_PHI_5",
+                              "Re":  -0.3463,
+                              "Im":  -0.09156
+                          },
+                          {
+                              "Step":  22,
+                              "FromState":  5,
+                              "ToState":  2,
+                              "Portal":  "PORTAL_PHI_2",
+                              "Re":  -0.29842,
+                              "Im":  -0.09183
+                          },
+                          {
+                              "Step":  23,
+                              "FromState":  2,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.29417,
+                              "Im":  -0.12574
+                          },
+                          {
+                              "Step":  24,
+                              "FromState":  3,
+                              "ToState":  1,
+                              "Portal":  "PORTAL_PHI_1",
+                              "Re":  -0.33272,
+                              "Im":  0.03739
+                          },
+                          {
+                              "Step":  25,
+                              "FromState":  1,
+                              "ToState":  2,
+                              "Portal":  "PORTAL_PHI_2",
+                              "Re":  -0.30759,
+                              "Im":  -0.10461
+                          },
+                          {
+                              "Step":  26,
+                              "FromState":  2,
+                              "ToState":  4,
+                              "Portal":  "PORTAL_PHI_4",
+                              "Re":  -0.63206,
+                              "Im":  -0.00153
+                          },
+                          {
+                              "Step":  27,
+                              "FromState":  4,
+                              "ToState":  0,
+                              "Portal":  "PORTAL_PHI_0",
+                              "Re":  -0.39233,
+                              "Im":  -0.09193
+                          },
+                          {
+                              "Step":  28,
+                              "FromState":  0,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.30519,
+                              "Im":  -0.11442
+                          },
+                          {
+                              "Step":  29,
+                              "FromState":  3,
+                              "ToState":  3,
+                              "Portal":  "PORTAL_PHI_3",
+                              "Re":  -0.29829,
+                              "Im":  -0.12771
+                          },
+                          {
+                              "Step":  30,
+                              "FromState":  3,
+                              "ToState":  4,
+                              "Portal":  "PORTAL_PHI_4",
+                              "Re":  -0.6411,
+                              "Im":  -0.00857
+                          },
+                          {
+                              "Step":  31,
+                              "FromState":  4,
+                              "ToState":  5,
+                              "Portal":  "PORTAL_PHI_5",
+                              "Re":  -0.34653,
+                              "Im":  -0.09132
+                          },
+                          {
+                              "Step":  32,
+                              "FromState":  5,
+                              "ToState":  0,
+                              "Portal":  "PORTAL_PHI_0",
+                              "Re":  -0.42348,
+                              "Im":  -0.05393
+                          },
+                          {
+                              "Step":  33,
+                              "FromState":  0,
+                              "ToState":  1,
+                              "Portal":  "PORTAL_PHI_1",
+                              "Re":  -0.29729,
+                              "Im":  0.08457
+                          },
+                          {
+                              "Step":  34,
+                              "FromState":  1,
+                              "ToState":  1,
+                              "Portal":  "PORTAL_PHI_1",
+                              "Re":  -0.2672,
+                              "Im":  0.01158
+                          },
+                          {
+                              "Step":  35,
+                              "FromState":  1,
+                              "ToState":  2,
+                              "Portal":  "PORTAL_PHI_2",
+                              "Re":  -0.31162,
+                              "Im":  -0.09799
+                          },
+                          {
+                              "Step":  36,
+                              "FromState":  2,
+                              "ToState":  1,
+                              "Portal":  "PORTAL_PHI_1",
+                              "Re":  -0.3228,
+                              "Im":  0.04208
+                          }
+                      ],
+    "AsciiArtSha512":  "23c4836d4f12990d3dfcf7f0ce5335afa5e0461f50ff11b5c52942ad638301dea7920f65b4dffa772a5f412b3b3c5f6863794b95dae157966c714381fcabf92d",
+    "AsciiArtLines":  [
+                          "                                             ",
+                          "                                             ",
+                          "                                             ",
+                          "                                             ",
+                          "                    ####                     ",
+                          "                  ..####.    3               ",
+                          "               .+##########.                 ",
+                          "       ##### .#1############    .  +#        ",
+                          "     ######..#############.#..#######.       ",
+                          " .####################################.      ",
+                          "  ###############################0#########  ",
+                          "      .#####4##############################. ",
+                          "       .#######..#.##########5##..######     ",
+                          "        #+  .    ##############. #####       ",
+                          "                 .##########+.               ",
+                          "                    .##2#..                  ",
+                          "                     ####                    ",
+                          "                                             ",
+                          "                                             ",
+                          "                                             ",
+                          "                                             "
+                      ]
+}

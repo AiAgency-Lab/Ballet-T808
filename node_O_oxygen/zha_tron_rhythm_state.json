@@ -1,0 +1,161 @@
+{
+    "System":  "ZHA_TRON_RHYTHM_BRIDGE",
+    "Location":  "Beverly Hills, NSW, Australia",
+    "FrequencyHz":  0.2,
+    "QuorumThreshold":  "\u003e66%",
+    "DashboardPort":  9000,
+    "Devices":  [
+                    {
+                        "id":  "light_living_room",
+                        "type":  "LIGHT",
+                        "state":  "ON",
+                        "brightness":  100
+                    },
+                    {
+                        "id":  "lock_front_door",
+                        "type":  "LOCK",
+                        "state":  "LOCKED",
+                        "battery":  96
+                    },
+                    {
+                        "id":  "thermostat_bedroom",
+                        "type":  "THERMOSTAT",
+                        "state":  "ACTIVE",
+                        "temp_c":  22
+                    },
+                    {
+                        "id":  "sensor_motion_hallway",
+                        "type":  "SENSOR",
+                        "state":  "MOTION_DETECTED",
+                        "motion":  true
+                    },
+                    {
+                        "id":  "plug_kitchen",
+                        "type":  "PLUG",
+                        "state":  "ON",
+                        "power_w":  45
+                    },
+                    {
+                        "id":  "switch_garden_grid",
+                        "type":  "SWITCH",
+                        "state":  "ON",
+                        "switch_state":  "ON"
+                    }
+                ],
+    "ExecutedCycles":  [
+                           {
+                               "cycle":  1,
+                               "frequency_hz":  0.2,
+                               "cycle_sec_cfg":  0.1,
+                               "state_sha256":  "df1dc10c944388603f41beb5ae831d1dd9468ebe775fe4151e436f8d90626513",
+                               "votes_for":  "4/5",
+                               "consensus_pct":  80,
+                               "quorum_gt_66":  true,
+                               "grid_health":  99.4,
+                               "energy_balance":  88.5,
+                               "phases":  [
+                                              {
+                                                  "phase":  "GRID_SYNC",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:20.7567788Z"
+                                              },
+                                              {
+                                                  "phase":  "HEARTBEAT",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:20.7900528Z"
+                                              },
+                                              {
+                                                  "phase":  "COMMITMENT",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:20.8233099Z"
+                                              },
+                                              {
+                                                  "phase":  "CONSENSUS",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:20.8567421Z"
+                                              },
+                                              {
+                                                  "phase":  "EXECUTION",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:20.8900693Z"
+                                              }
+                                          ]
+                           },
+                           {
+                               "cycle":  2,
+                               "frequency_hz":  0.2,
+                               "cycle_sec_cfg":  0.1,
+                               "state_sha256":  "6def7722cb831791e1e95e0c35088a47a3b02ba94660a207f97b653071f168a3",
+                               "votes_for":  "4/5",
+                               "consensus_pct":  80,
+                               "quorum_gt_66":  true,
+                               "grid_health":  99.4,
+                               "energy_balance":  88.5,
+                               "phases":  [
+                                              {
+                                                  "phase":  "GRID_SYNC",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:20.9614539Z"
+                                              },
+                                              {
+                                                  "phase":  "HEARTBEAT",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:20.9899089Z"
+                                              },
+                                              {
+                                                  "phase":  "COMMITMENT",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.0231386Z"
+                                              },
+                                              {
+                                                  "phase":  "CONSENSUS",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.0565667Z"
+                                              },
+                                              {
+                                                  "phase":  "EXECUTION",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.0899984Z"
+                                              }
+                                          ]
+                           },
+                           {
+                               "cycle":  3,
+                               "frequency_hz":  0.2,
+                               "cycle_sec_cfg":  0.1,
+                               "state_sha256":  "1d06ca311c811cd8542f4c40b5949fd2ccab8cd2169759bf91d1e848e119aa15",
+                               "votes_for":  "4/5",
+                               "consensus_pct":  80,
+                               "quorum_gt_66":  true,
+                               "grid_health":  99.4,
+                               "energy_balance":  88.5,
+                               "phases":  [
+                                              {
+                                                  "phase":  "GRID_SYNC",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.1232791Z"
+                                              },
+                                              {
+                                                  "phase":  "HEARTBEAT",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.1450758Z"
+                                              },
+                                              {
+                                                  "phase":  "COMMITMENT",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.1777867Z"
+                                              },
+                                              {
+                                                  "phase":  "CONSENSUS",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.2123193Z"
+                                              },
+                                              {
+                                                  "phase":  "EXECUTION",
+                                                  "window_ms":  20,
+                                                  "utc_stamp":  "2026-12-09T22:36:21.2398315Z"
+                                              }
+                                          ]
+                           }
+                       ]
+}

@@ -1,0 +1,241 @@
+{
+    "System":  "RESONANCE_WARP_MARKOV_3N_PLUS_7",
+    "TimestampUtc":  "2026-12-09T22:48:17.7207532Z",
+    "BaseFreqHz":  432,
+    "IntentTarget":  0.75,
+    "CouplingK":  1.85,
+    "MarkovFlipProb":  0.15,
+    "Max3n7Steps":  40,
+    "LockedTicks":  9,
+    "TotalTicks":  12,
+    "Stream":  [
+                   {
+                       "tick":  1,
+                       "order_r":  0,
+                       "warped_freq_hz":  397.44,
+                       "intent_bend":  -1,
+                       "phase_locked":  false,
+                       "markov_3n7":  {
+                                          "start_n":  31,
+                                          "final_n":  105,
+                                          "steps_taken":  23,
+                                          "status":  "CYCLE_DETECTED_AT_105",
+                                          "transitions":  {
+                                                              "markov_jump":  6,
+                                                              "odd_3n_plus_7":  7,
+                                                              "even_div2":  10
+                                                          },
+                                          "path_preview":  "31 -\u003e 100 -\u003e 105 -\u003e 322 -\u003e 161 -\u003e 490 -\u003e 245 -\u003e 742 -\u003e 371 -\u003e 1120 -\u003e 560 -\u003e 280 -\u003e ... (24 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  2,
+                       "order_r":  0.1566,
+                       "warped_freq_hz":  403.098,
+                       "intent_bend":  -0.9916,
+                       "phase_locked":  false,
+                       "markov_3n7":  {
+                                          "start_n":  51,
+                                          "final_n":  40,
+                                          "steps_taken":  9,
+                                          "status":  "CYCLE_DETECTED_AT_40",
+                                          "transitions":  {
+                                                              "markov_jump":  0,
+                                                              "odd_3n_plus_7":  3,
+                                                              "even_div2":  6
+                                                          },
+                                          "path_preview":  "51 -\u003e 160 -\u003e 80 -\u003e 40 -\u003e 20 -\u003e 10 -\u003e 5 -\u003e 22 -\u003e 11 -\u003e 40"
+                                      }
+                   },
+                   {
+                       "tick":  3,
+                       "order_r":  0.4438,
+                       "warped_freq_hz":  415.455,
+                       "intent_bend":  -0.8607,
+                       "phase_locked":  false,
+                       "markov_3n7":  {
+                                          "start_n":  83,
+                                          "final_n":  43,
+                                          "steps_taken":  40,
+                                          "status":  "MAX_STEPS_REACHED",
+                                          "transitions":  {
+                                                              "markov_jump":  5,
+                                                              "odd_3n_plus_7":  13,
+                                                              "even_div2":  22
+                                                          },
+                                          "path_preview":  "83 -\u003e 256 -\u003e 265 -\u003e 802 -\u003e 809 -\u003e 2434 -\u003e 1217 -\u003e 3658 -\u003e 1829 -\u003e 5494 -\u003e 2747 -\u003e 8248 -\u003e ... (41 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  4,
+                       "order_r":  0.7576,
+                       "warped_freq_hz":  428.133,
+                       "intent_bend":  -0.4615,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  119,
+                                          "final_n":  91,
+                                          "steps_taken":  40,
+                                          "status":  "MAX_STEPS_REACHED",
+                                          "transitions":  {
+                                                              "markov_jump":  8,
+                                                              "odd_3n_plus_7":  12,
+                                                              "even_div2":  20
+                                                          },
+                                          "path_preview":  "119 -\u003e 364 -\u003e 369 -\u003e 1114 -\u003e 1121 -\u003e 1128 -\u003e 564 -\u003e 282 -\u003e 141 -\u003e 430 -\u003e 439 -\u003e 1324 -\u003e ... (41 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  5,
+                       "order_r":  0.9949,
+                       "warped_freq_hz":  431.925,
+                       "intent_bend":  -0.4235,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  146,
+                                          "final_n":  250,
+                                          "steps_taken":  40,
+                                          "status":  "MAX_STEPS_REACHED",
+                                          "transitions":  {
+                                                              "markov_jump":  7,
+                                                              "odd_3n_plus_7":  13,
+                                                              "even_div2":  20
+                                                          },
+                                          "path_preview":  "146 -\u003e 73 -\u003e 226 -\u003e 233 -\u003e 706 -\u003e 353 -\u003e 1066 -\u003e 533 -\u003e 1606 -\u003e 803 -\u003e 2416 -\u003e 1208 -\u003e ... (41 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  6,
+                       "order_r":  0.9961,
+                       "warped_freq_hz":  431.993,
+                       "intent_bend":  -0.051,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  151,
+                                          "final_n":  184,
+                                          "steps_taken":  27,
+                                          "status":  "CYCLE_DETECTED_AT_184",
+                                          "transitions":  {
+                                                              "markov_jump":  3,
+                                                              "odd_3n_plus_7":  9,
+                                                              "even_div2":  15
+                                                          },
+                                          "path_preview":  "151 -\u003e 460 -\u003e 230 -\u003e 115 -\u003e 352 -\u003e 176 -\u003e 181 -\u003e 184 -\u003e 92 -\u003e 46 -\u003e 55 -\u003e 172 -\u003e ... (28 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  7,
+                       "order_r":  0.9961,
+                       "warped_freq_hz":  431.937,
+                       "intent_bend":  -0.4696,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  155,
+                                          "final_n":  50,
+                                          "steps_taken":  24,
+                                          "status":  "CYCLE_DETECTED_AT_50",
+                                          "transitions":  {
+                                                              "markov_jump":  5,
+                                                              "odd_3n_plus_7":  6,
+                                                              "even_div2":  13
+                                                          },
+                                          "path_preview":  "155 -\u003e 472 -\u003e 236 -\u003e 118 -\u003e 59 -\u003e 184 -\u003e 92 -\u003e 46 -\u003e 49 -\u003e 154 -\u003e 77 -\u003e 80 -\u003e ... (25 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  8,
+                       "order_r":  0.9986,
+                       "warped_freq_hz":  431.976,
+                       "intent_bend":  -0.4973,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  159,
+                                          "final_n":  3154,
+                                          "steps_taken":  40,
+                                          "status":  "MAX_STEPS_REACHED",
+                                          "transitions":  {
+                                                              "markov_jump":  8,
+                                                              "odd_3n_plus_7":  14,
+                                                              "even_div2":  18
+                                                          },
+                                          "path_preview":  "159 -\u003e 484 -\u003e 242 -\u003e 121 -\u003e 370 -\u003e 185 -\u003e 562 -\u003e 567 -\u003e 1708 -\u003e 1715 -\u003e 5152 -\u003e 2576 -\u003e ... (41 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  9,
+                       "order_r":  0.9989,
+                       "warped_freq_hz":  431.975,
+                       "intent_bend":  -0.669,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  163,
+                                          "final_n":  100,
+                                          "steps_taken":  15,
+                                          "status":  "CYCLE_DETECTED_AT_100",
+                                          "transitions":  {
+                                                              "markov_jump":  1,
+                                                              "odd_3n_plus_7":  5,
+                                                              "even_div2":  9
+                                                          },
+                                          "path_preview":  "163 -\u003e 496 -\u003e 248 -\u003e 124 -\u003e 62 -\u003e 31 -\u003e 100 -\u003e 50 -\u003e 25 -\u003e 82 -\u003e 85 -\u003e 262 -\u003e ... (16 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  10,
+                       "order_r":  0.9993,
+                       "warped_freq_hz":  431.989,
+                       "intent_bend":  -0.4635,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  167,
+                                          "final_n":  35,
+                                          "steps_taken":  18,
+                                          "status":  "CYCLE_DETECTED_AT_35",
+                                          "transitions":  {
+                                                              "markov_jump":  4,
+                                                              "odd_3n_plus_7":  4,
+                                                              "even_div2":  10
+                                                          },
+                                          "path_preview":  "167 -\u003e 176 -\u003e 88 -\u003e 44 -\u003e 22 -\u003e 31 -\u003e 100 -\u003e 50 -\u003e 25 -\u003e 82 -\u003e 41 -\u003e 130 -\u003e ... (19 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  11,
+                       "order_r":  0.9997,
+                       "warped_freq_hz":  431.995,
+                       "intent_bend":  -0.4743,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  171,
+                                          "final_n":  35,
+                                          "steps_taken":  23,
+                                          "status":  "CYCLE_DETECTED_AT_35",
+                                          "transitions":  {
+                                                              "markov_jump":  4,
+                                                              "odd_3n_plus_7":  6,
+                                                              "even_div2":  13
+                                                          },
+                                          "path_preview":  "171 -\u003e 520 -\u003e 260 -\u003e 130 -\u003e 65 -\u003e 70 -\u003e 35 -\u003e 112 -\u003e 56 -\u003e 28 -\u003e 33 -\u003e 106 -\u003e ... (24 nodes)"
+                                      }
+                   },
+                   {
+                       "tick":  12,
+                       "order_r":  0.9997,
+                       "warped_freq_hz":  431.996,
+                       "intent_bend":  -0.3969,
+                       "phase_locked":  true,
+                       "markov_3n7":  {
+                                          "start_n":  175,
+                                          "final_n":  821,
+                                          "steps_taken":  40,
+                                          "status":  "MAX_STEPS_REACHED",
+                                          "transitions":  {
+                                                              "markov_jump":  3,
+                                                              "odd_3n_plus_7":  15,
+                                                              "even_div2":  22
+                                                          },
+                                          "path_preview":  "175 -\u003e 532 -\u003e 266 -\u003e 133 -\u003e 406 -\u003e 203 -\u003e 616 -\u003e 308 -\u003e 154 -\u003e 77 -\u003e 238 -\u003e 119 -\u003e ... (41 nodes)"
+                                      }
+                   }
+               ]
+}

@@ -1,0 +1,67 @@
+﻿{
+    "Shape":  "Regular Tetrahedron",
+    "ElementNode":  "HYDROGEN (H) // TETRA",
+    "Location":  "Hobart, Tasmania, Australia",
+    "EdgeLength":  10,
+    "SurfaceArea":  173.205081,
+    "Volume":  117.85113,
+    "Height":  8.164966,
+    "Vertices":  [
+                     {
+                         "Name":  "V1",
+                         "X":  3.53553391,
+                         "Y":  3.53553391,
+                         "Z":  3.53553391
+                     },
+                     {
+                         "Name":  "V2",
+                         "X":  3.53553391,
+                         "Y":  -3.53553391,
+                         "Z":  -3.53553391
+                     },
+                     {
+                         "Name":  "V3",
+                         "X":  -3.53553391,
+                         "Y":  3.53553391,
+                         "Z":  -3.53553391
+                     },
+                     {
+                         "Name":  "V4",
+                         "X":  -3.53553391,
+                         "Y":  -3.53553391,
+                         "Z":  3.53553391
+                     }
+                 ],
+    "EdgeChecks":  [
+                       {
+                           "Pair":  "V1-V2",
+                           "Distance":  10,
+                           "Aligned":  true
+                       },
+                       {
+                           "Pair":  "V1-V3",
+                           "Distance":  10,
+                           "Aligned":  true
+                       },
+                       {
+                           "Pair":  "V1-V4",
+                           "Distance":  10,
+                           "Aligned":  true
+                       },
+                       {
+                           "Pair":  "V2-V3",
+                           "Distance":  10,
+                           "Aligned":  true
+                       },
+                       {
+                           "Pair":  "V2-V4",
+                           "Distance":  10,
+                           "Aligned":  true
+                       },
+                       {
+                           "Pair":  "V3-V4",
+                           "Distance":  10,
+                           "Aligned":  true
+                       }
+                   ]
+}

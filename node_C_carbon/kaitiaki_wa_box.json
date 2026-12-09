@@ -1,0 +1,75 @@
+﻿{
+    "ContainerKanji":  "護",
+    "ContainerReading":  "go",
+    "ContainerMeaning":  "To guard, to shield, to uphold, to protect without domination",
+    "HarmonyKanji":  "和",
+    "HarmonyReading":  "wa",
+    "HarmonyMeaning":  "Harmony, balance, relational peace, joining without domination",
+    "MaoriBindings":  {
+                          "Kaitiakitanga":  "Guardianship that preserves mauri, mana, tapu, and whanaungatanga",
+                          "Whakakotahi":  "To bring together without erasing difference",
+                          "Mauri":  "Life-force integrity of the child, the user, the whānau",
+                          "Mana":  "Authority remains with the human, always",
+                          "Tapu":  "Sacred boundaries encoded as hard stops",
+                          "Aroha":  "Compassion as a computational invariant",
+                          "Whanaungatanga":  "Relationships as first-class state; no isolation logic allowed"
+                      },
+    "CoreLaw":  "護: The system may compute, decide, and cycle, but it must never harm, diminish, or override the mauri of those within its reach.",
+    "HarmonyDoctrine":  "和 — Whakakotahi Mauri: The engine may compute, decide, and cycle, but it must never fracture the mauri of those it touches. Harmony is the invariant; agency is the boundary.",
+    "Invariants":  [
+                       "I1 — Agency \u003e Accuracy \u003e Throughput",
+                       "I2 — Clarity \u003e Cleverness",
+                       "I3 — Care \u003e Coverage",
+                       "I4 — No decision is valid if it reduces mauri or mana",
+                       "I5 — No cycle is sovereign; only the user is sovereign"
+                   ],
+    "OperationalRules":  [
+                             "R1 — If a state risks harm: block.",
+                             "R2 — If a state risks confusion: slow.",
+                             "R3 — If a state risks override: stop.",
+                             "R4 — If a state preserves mauri: proceed.",
+                             "R5 — If a state strengthens relationships: prefer."
+                         ],
+    "MetaStructure":  [
+                          "護 is the container.",
+                          "The doctrine is the content.",
+                          "The engine remains unchanged.",
+                          "The box holds the meaning.",
+                          "The meaning shapes the behaviour.",
+                          "The behaviour protects the user.",
+                          "和 stays as the symbolic anchor; all logic remains unchanged — only interpreted through harmony."
+                      ],
+    "Tagline":  "護 — The guardian that never takes, only shields.",
+    "ElementNode":  "CARBON (C) // ICOSA",
+    "Location":  "Beverly Hills, NSW, Australia",
+    "StateSignals":  {
+                         "HarmRisk":  false,
+                         "ConfusionRisk":  false,
+                         "OverrideRisk":  false,
+                         "PreservesMauri":  true,
+                         "StrengthensWhanau":  true,
+                         "HumanSovereign":  true,
+                         "TapuBoundariesIntact":  true
+                     },
+    "GateDecision":  "R4_R5_PROCEED_RELATIONAL_HARMONY",
+    "RelationalGraph":  [
+                            {
+                                "Node":  "HYDROGEN (H) // TETRA",
+                                "Path":  "C:\\SPACE\\deploy_package\\node_H_hydrogen\\tetra_geometry.json",
+                                "Linked":  true,
+                                "Sha512":  "2fdddbd79de28077963d412f89890e6eb87dd6d346f9ba72caf9f16258731aebd4cbb431627f64ece7e712bbd4327ac7068fff0ecafaba299400bbba26714ddf"
+                            },
+                            {
+                                "Node":  "NITROGEN (N) // OCTA",
+                                "Path":  "C:\\SPACE\\deploy_package\\node_N_nitrogen\\tenet_yinyang_247.json",
+                                "Linked":  true,
+                                "Sha512":  "727bda63bb3da3b4d109303a740fdfb82aae5dfd5d94f82aed2817ae7e5f0126776458e2da4e6165d6605ceb82ee72f0486ab21fdb9becf5f714d3cfd3cbce80"
+                            },
+                            {
+                                "Node":  "OXYGEN (O) // CUBE",
+                                "Path":  "C:\\SPACE\\deploy_package\\node_O_oxygen\\entropoly_r1_doctrine.json",
+                                "Linked":  true,
+                                "Sha512":  "26545a0e10347adb46dc6e575211431f6c5a26d542705fc148b82fc5a8dbff5d9e4eac77822998f257976cf5ed14e4986bae8be1cea37393696dc68f0d7bfd21"
+                            }
+                        ]
+}

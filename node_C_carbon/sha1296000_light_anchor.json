@@ -1,0 +1,18 @@
+﻿{
+    "Anchor":  "SHA1296000ARCS_SPEED_OF_LIGHT",
+    "ElementNode":  "CARBON (C) // ICOSA",
+    "Location":  "Hobart, Tasmania, Australia",
+    "TotalArcSeconds":  1296000,
+    "CompressionScale":  3600,
+    "BaselineDegrees":  360,
+    "SegmentArcs":  3,
+    "SegmentTimeSec":  0.2,
+    "SpeedOfLightMs":  299792458,
+    "LightMetersPerArcSec":  231.321341,
+    "LightMeters3Arcs":  693.964023,
+    "WobbleSeed":  0.052,
+    "WavelengthClosureM":  4448.487328,
+    "CanonicalSeed":  "ARCS=1296000|SCALE=3600|DEG=360|SEG=3|C=299792458|WOBBLE=0.052",
+    "SeedSha256":  "e25e6d8787b77698b0073818b285308212845af07cfddff42481affe3b89b14a",
+    "SeedSha512":  "aefde39fcbfac2f456d1c780c7aeb932a746ab232e188ebb08435d1470de647d14fc370413efbf2d8c6c39ad7c113e96b0cfb7135ea5f8793aeef9b4302afd20"
+}
