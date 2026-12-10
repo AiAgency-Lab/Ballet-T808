@@ -1,0 +1,25 @@
+{
+    "CheckedUTC":  "2026-12-10T00:27:40.7159790Z",
+    "RpcUsed":  "https://polygon-bor-rpc.publicnode.com",
+    "Registry":  "0xa9a6A3626993D487d2Dbda3173cf58cA1a9D9e9f",
+    "Holdings":  [
+                     {
+                         "Wallet":  "0x84CA4aFC3F395ebc0b519680B546Cd604C9c2018",
+                         "Network":  "Polygon Mainnet",
+                         "Contract":  "0xa9a6A3626993D487d2Dbda3173cf58cA1a9D9e9f",
+                         "Erc721Domains":  0
+                     },
+                     {
+                         "Wallet":  "0xabf4e0A237E4632b1740fdBe118162aA33b4F5aD",
+                         "Network":  "Polygon Mainnet",
+                         "Contract":  "0xa9a6A3626993D487d2Dbda3173cf58cA1a9D9e9f",
+                         "Erc721Domains":  0
+                     },
+                     {
+                         "Wallet":  "0x1AE2AF702063d304F8EBAC2153c91D79c62E381c",
+                         "Network":  "Polygon Mainnet",
+                         "Contract":  "0xa9a6A3626993D487d2Dbda3173cf58cA1a9D9e9f",
+                         "Erc721Domains":  21
+                     }
+                 ]
+}
