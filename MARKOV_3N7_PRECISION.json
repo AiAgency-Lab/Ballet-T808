@@ -1,0 +1,225 @@
+{
+    "GeneratedUTC":  "2026-12-10T02:26:47.7423360Z",
+    "RuleEquation":  "T(n) = 3n + 7 if odd else n / 2",
+    "MarkovChainOrder":  [
+                             "SLIP_READ",
+                             "WHIP_COUNTER",
+                             "GUARD_LOCK"
+                         ],
+    "TransitionMatrix":  {
+                             "SLIP_READ":  {
+                                               "SLIP_READ":  0.1667,
+                                               "WHIP_COUNTER":  0,
+                                               "GUARD_LOCK":  0.8333
+                                           },
+                             "GUARD_LOCK":  {
+                                                "SLIP_READ":  0,
+                                                "WHIP_COUNTER":  0.6667,
+                                                "GUARD_LOCK":  0.3333
+                                            },
+                             "WHIP_COUNTER":  {
+                                                  "SLIP_READ":  0.5556,
+                                                  "WHIP_COUNTER":  0,
+                                                  "GUARD_LOCK":  0.4444
+                                              }
+                         },
+    "SealHash":  "b6f6983eae3fc2688567fc6b8ecb8f445b39b74ebadb38db4f2d744a79bd8fdb",
+    "Trajectory":  [
+                       {
+                           "Step":  1,
+                           "InputN":  "27",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "88",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  2,
+                           "InputN":  "88",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "44",
+                           "State":  "SLIP_READ"
+                       },
+                       {
+                           "Step":  3,
+                           "InputN":  "44",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "22",
+                           "State":  "SLIP_READ"
+                       },
+                       {
+                           "Step":  4,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  5,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  6,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ"
+                       },
+                       {
+                           "Step":  7,
+                           "InputN":  "20",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "10",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  8,
+                           "InputN":  "10",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "5",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  9,
+                           "InputN":  "5",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "22",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  10,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  11,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  12,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ"
+                       },
+                       {
+                           "Step":  13,
+                           "InputN":  "20",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "10",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  14,
+                           "InputN":  "10",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "5",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  15,
+                           "InputN":  "5",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "22",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  16,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  17,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  18,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ"
+                       },
+                       {
+                           "Step":  19,
+                           "InputN":  "20",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "10",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  20,
+                           "InputN":  "10",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "5",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  21,
+                           "InputN":  "5",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "22",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  22,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  23,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  24,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ"
+                       },
+                       {
+                           "Step":  25,
+                           "InputN":  "20",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "10",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  26,
+                           "InputN":  "10",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "5",
+                           "State":  "GUARD_LOCK"
+                       },
+                       {
+                           "Step":  27,
+                           "InputN":  "5",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "22",
+                           "State":  "WHIP_COUNTER"
+                       },
+                       {
+                           "Step":  28,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK"
+                       }
+                   ]
+}

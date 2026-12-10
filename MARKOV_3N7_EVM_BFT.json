@@ -1,0 +1,300 @@
+{
+    "GeneratedUTC":  "2026-12-10T02:27:48.2835301Z",
+    "RuleEquation":  "T(n) = 3n + 7 if odd else n / 2",
+    "BftParameters":  {
+                          "MaxFaultsF":  1,
+                          "ValidatorCount":  4,
+                          "QuorumThreshold":  3,
+                          "CommittedSteps":  24,
+                          "TotalSteps":  24
+                      },
+    "MarkovChainOrder":  [
+                             "SLIP_READ",
+                             "WHIP_COUNTER",
+                             "GUARD_LOCK"
+                         ],
+    "TransitionMatrix":  {
+                             "SLIP_READ":  {
+                                               "SLIP_READ":  0.2,
+                                               "WHIP_COUNTER":  0,
+                                               "GUARD_LOCK":  0.8
+                                           },
+                             "GUARD_LOCK":  {
+                                                "SLIP_READ":  0,
+                                                "WHIP_COUNTER":  0.7,
+                                                "GUARD_LOCK":  0.3
+                                            },
+                             "WHIP_COUNTER":  {
+                                                  "SLIP_READ":  0.625,
+                                                  "WHIP_COUNTER":  0,
+                                                  "GUARD_LOCK":  0.375
+                                              }
+                         },
+    "SealHash":  "e6af87e2b5e1d0758bed6fdfedc1a14ac9a8a2aab3d468d7e1312a89f161b35f",
+    "Trajectory":  [
+                       {
+                           "Step":  1,
+                           "InputN":  "27",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "88",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0x1b171a6da38fc8a9ee4d26fa77ec0b1b235ba9b235cd59c16e4ad6fa70c01eb2",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  2,
+                           "InputN":  "88",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "44",
+                           "State":  "SLIP_READ",
+                           "EvmSlot":  "0xbda3faf7933c317320cbd06902836ece58b01dc201dcd7fe350bc2d1e075a50e",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  3,
+                           "InputN":  "44",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "22",
+                           "State":  "SLIP_READ",
+                           "EvmSlot":  "0x7b577c9870bfa7ac567d66adbbf194205d35c88919e7203de6c8607d0905cfc7",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  4,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0xfd7ec90e4328e70d673cfa3f12b15b70a995179ff2f6f942277481e851d8909b",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  5,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0x98cffcfc1fabebc40a9571e4fe67d80beaa1ec03291fa718ddbd5e6da9c7e257",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  6,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ",
+                           "EvmSlot":  "0x55c00ca24294372c8b7b9d390734068dde4a803e28f5bd3ff687316ce4b7ccb0",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  3,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  7,
+                           "InputN":  "20",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "10",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x9bf6fb69eb88e956a06e6743ed291f49a70a5db52cad8d91fba184f8093e69f4",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  8,
+                           "InputN":  "10",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "5",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x9537013e5bb988dde1e8dc278df005d187424be15f7fd701c0527c9dddf02f60",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  9,
+                           "InputN":  "5",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "22",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0x45617214adb5fd76ef25478375434128793c21c823ce1f28235fc77c23d0b8ff",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  10,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x98487ef5bb69cdddcb3701724304e8b43a87a40e47c66972bc51d5bb4a0926da",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  11,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0x0a194025f5e32965799b8fd71d397772a3ecbbd5cc307ccdbc673cb745ecb0b3",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  12,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ",
+                           "EvmSlot":  "0x56abfde4d8200354fd8661194e93eb54b40aeacd155b2e0cde636252a060b76f",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  13,
+                           "InputN":  "20",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "10",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0xb7044d6377a7f79259e4add35165594722170960955193f6d8ee0f1b93088647",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  14,
+                           "InputN":  "10",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "5",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x324460ea6ab19f328a9c3981ee185868f441a4cf4e61a700f4c571031df0669c",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  15,
+                           "InputN":  "5",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "22",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0xedc0f3ad4de44db9c892926e314ce508d9c730a4c9de83f982a09f8ec71ad0c7",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  16,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x07dc6d76b215944418128627867a2447585be9cf3dac817ffe385b648a2bc2b4",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  17,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0x461c0f9ac8dbed848ae405088b689ae7f059245372856ec3a99a208ec75514eb",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  18,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ",
+                           "EvmSlot":  "0x424a2d824904ed83ef1d351c41b6c8c55e0f6c825ca15676ba7bd64bec3af656",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  19,
+                           "InputN":  "20",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "10",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x16dbfd8bacc1f376f2eb7cc9a997dc938b07a923a9e0e2b2cba6cc396f7d7d98",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  20,
+                           "InputN":  "10",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "5",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x2cf92392610a4588248f7965a20a429e69f541466fcbd5ea09fa229eb3bfa778",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  21,
+                           "InputN":  "5",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "22",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0x44529e9243e6519ca58d0222e45af0d09ea1612cb6816e4cfc2fbf420bd149d4",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  22,
+                           "InputN":  "22",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "11",
+                           "State":  "GUARD_LOCK",
+                           "EvmSlot":  "0x676209881a387658c84b8b15a98ba90cfb97c38ac2ba67c7295e2fe2e810860c",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  23,
+                           "InputN":  "11",
+                           "Rule":  "3N_PLUS_7",
+                           "NextN":  "40",
+                           "State":  "WHIP_COUNTER",
+                           "EvmSlot":  "0xbed802dc5ed8d97c0986677433cd88130673ed3a955fa5c013cd6eb45f10918a",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       },
+                       {
+                           "Step":  24,
+                           "InputN":  "40",
+                           "Rule":  "HALVE_EVEN",
+                           "NextN":  "20",
+                           "State":  "SLIP_READ",
+                           "EvmSlot":  "0x781de4dc8845f37eb9109b5de53633356ec74780acf5584440bdae53cbea4bc8",
+                           "BftStatus":  "BFT_COMMIT",
+                           "AgreeVotes":  4,
+                           "QuorumReq":  3
+                       }
+                   ]
+}

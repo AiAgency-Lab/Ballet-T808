@@ -1,0 +1,226 @@
+{
+    "GeneratedUTC":  "2026-12-10T02:22:15.2156938Z",
+    "CircadianSine":  0.5814,
+    "PrevSealHash":  "3cbda3c695b2d06ddf8a285952b0bb5e0295c00890cd43f0af03314c5767f722",
+    "FinalCoherence":  0.9917,
+    "FinalState":  "LAMINAR_LOCK",
+    "SealHash":  "f937f54335cbc68dd2b38c76d0886cb8d0864194bbe4e89524405bf0721e822b",
+    "Steps":  [
+                  {
+                      "Step":  1,
+                      "CouplingK":  0.4,
+                      "OrderR":  0.6202,
+                      "PhaseDelta":  0.7844,
+                      "BioelectricMv":  -8.17,
+                      "CarrierMHz":  47.21,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  2,
+                      "CouplingK":  0.59,
+                      "OrderR":  0.5827,
+                      "PhaseDelta":  0.8127,
+                      "BioelectricMv":  -11.74,
+                      "CarrierMHz":  44.96,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  3,
+                      "CouplingK":  0.78,
+                      "OrderR":  0.5543,
+                      "PhaseDelta":  0.8323,
+                      "BioelectricMv":  -14.43,
+                      "CarrierMHz":  43.26,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  4,
+                      "CouplingK":  0.97,
+                      "OrderR":  0.5351,
+                      "PhaseDelta":  0.8448,
+                      "BioelectricMv":  -16.26,
+                      "CarrierMHz":  42.11,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  5,
+                      "CouplingK":  1.17,
+                      "OrderR":  0.526,
+                      "PhaseDelta":  0.8505,
+                      "BioelectricMv":  -17.12,
+                      "CarrierMHz":  41.56,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  6,
+                      "CouplingK":  1.36,
+                      "OrderR":  0.5271,
+                      "PhaseDelta":  0.8498,
+                      "BioelectricMv":  -17.02,
+                      "CarrierMHz":  41.63,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  7,
+                      "CouplingK":  1.55,
+                      "OrderR":  0.5391,
+                      "PhaseDelta":  0.8423,
+                      "BioelectricMv":  -15.88,
+                      "CarrierMHz":  42.35,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  8,
+                      "CouplingK":  1.74,
+                      "OrderR":  0.5629,
+                      "PhaseDelta":  0.8265,
+                      "BioelectricMv":  -13.62,
+                      "CarrierMHz":  43.77,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  9,
+                      "CouplingK":  1.93,
+                      "OrderR":  0.5992,
+                      "PhaseDelta":  0.8006,
+                      "BioelectricMv":  -10.17,
+                      "CarrierMHz":  45.95,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  10,
+                      "CouplingK":  2.12,
+                      "OrderR":  0.6481,
+                      "PhaseDelta":  0.7616,
+                      "BioelectricMv":  -5.52,
+                      "CarrierMHz":  48.89,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  11,
+                      "CouplingK":  2.31,
+                      "OrderR":  0.7076,
+                      "PhaseDelta":  0.7066,
+                      "BioelectricMv":  0.13,
+                      "CarrierMHz":  52.46,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  12,
+                      "CouplingK":  2.5,
+                      "OrderR":  0.773,
+                      "PhaseDelta":  0.6344,
+                      "BioelectricMv":  6.34,
+                      "CarrierMHz":  56.38,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  13,
+                      "CouplingK":  2.7,
+                      "OrderR":  0.8372,
+                      "PhaseDelta":  0.5468,
+                      "BioelectricMv":  12.44,
+                      "CarrierMHz":  60.23,
+                      "FlowState":  "DAMPING_TURBULENCE"
+                  },
+                  {
+                      "Step":  14,
+                      "CouplingK":  2.89,
+                      "OrderR":  0.8915,
+                      "PhaseDelta":  0.453,
+                      "BioelectricMv":  17.6,
+                      "CarrierMHz":  63.49,
+                      "FlowState":  "HARMONIC_CHANNEL"
+                  },
+                  {
+                      "Step":  15,
+                      "CouplingK":  3.08,
+                      "OrderR":  0.931,
+                      "PhaseDelta":  0.3649,
+                      "BioelectricMv":  21.35,
+                      "CarrierMHz":  65.86,
+                      "FlowState":  "HARMONIC_CHANNEL"
+                  },
+                  {
+                      "Step":  16,
+                      "CouplingK":  3.27,
+                      "OrderR":  0.9563,
+                      "PhaseDelta":  0.2925,
+                      "BioelectricMv":  23.76,
+                      "CarrierMHz":  67.38,
+                      "FlowState":  "HARMONIC_CHANNEL"
+                  },
+                  {
+                      "Step":  17,
+                      "CouplingK":  3.46,
+                      "OrderR":  0.9709,
+                      "PhaseDelta":  0.2394,
+                      "BioelectricMv":  25.14,
+                      "CarrierMHz":  68.25,
+                      "FlowState":  "HARMONIC_CHANNEL"
+                  },
+                  {
+                      "Step":  18,
+                      "CouplingK":  3.65,
+                      "OrderR":  0.9792,
+                      "PhaseDelta":  0.203,
+                      "BioelectricMv":  25.93,
+                      "CarrierMHz":  68.75,
+                      "FlowState":  "HARMONIC_CHANNEL"
+                  },
+                  {
+                      "Step":  19,
+                      "CouplingK":  3.84,
+                      "OrderR":  0.9839,
+                      "PhaseDelta":  0.179,
+                      "BioelectricMv":  26.38,
+                      "CarrierMHz":  69.03,
+                      "FlowState":  "LAMINAR_LOCK"
+                  },
+                  {
+                      "Step":  20,
+                      "CouplingK":  4.03,
+                      "OrderR":  0.9867,
+                      "PhaseDelta":  0.1628,
+                      "BioelectricMv":  26.64,
+                      "CarrierMHz":  69.2,
+                      "FlowState":  "LAMINAR_LOCK"
+                  },
+                  {
+                      "Step":  21,
+                      "CouplingK":  4.23,
+                      "OrderR":  0.9885,
+                      "PhaseDelta":  0.151,
+                      "BioelectricMv":  26.81,
+                      "CarrierMHz":  69.31,
+                      "FlowState":  "LAMINAR_LOCK"
+                  },
+                  {
+                      "Step":  22,
+                      "CouplingK":  4.42,
+                      "OrderR":  0.9898,
+                      "PhaseDelta":  0.1421,
+                      "BioelectricMv":  26.94,
+                      "CarrierMHz":  69.39,
+                      "FlowState":  "LAMINAR_LOCK"
+                  },
+                  {
+                      "Step":  23,
+                      "CouplingK":  4.61,
+                      "OrderR":  0.9909,
+                      "PhaseDelta":  0.1349,
+                      "BioelectricMv":  27.04,
+                      "CarrierMHz":  69.45,
+                      "FlowState":  "LAMINAR_LOCK"
+                  },
+                  {
+                      "Step":  24,
+                      "CouplingK":  4.8,
+                      "OrderR":  0.9917,
+                      "PhaseDelta":  0.1287,
+                      "BioelectricMv":  27.12,
+                      "CarrierMHz":  69.5,
+                      "FlowState":  "LAMINAR_LOCK"
+                  }
+              ]
+}
