@@ -1,0 +1,404 @@
+﻿{
+    "SavedUtc":  "2026-12-10T03:14:59.6424989Z",
+    "TargetDir":  "C:\\SPACE\\deploy_package",
+    "RemoteName":  "origin",
+    "BranchName":  "main",
+    "FileCount":  79,
+    "Files":  [
+                  {
+                      "RelativePath":  ".ai_oracle_log",
+                      "SHA256":  "15D10223BB3D7692C713B13A3AFF0A810FB74C2ED096E44A162843C7339EE6F2",
+                      "SizeBytes":  575
+                  },
+                  {
+                      "RelativePath":  ".gitattributes",
+                      "SHA256":  "7F3AE800F7A48018F5D5FF529D3C2B0D456BEAC2894CAD22BFF7B20D8039A80B",
+                      "SizeBytes":  113
+                  },
+                  {
+                      "RelativePath":  ".gitignore",
+                      "SHA256":  "A894849D73F841FEF025A6C4300AF813DF6BA9E13ECF2698EFBB16C008060293",
+                      "SizeBytes":  48
+                  },
+                  {
+                      "RelativePath":  ".mesh_lock",
+                      "SHA256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                      "SizeBytes":  0
+                  },
+                  {
+                      "RelativePath":  "AGENCY101_DAG_BTREE_ROOT.json",
+                      "SHA256":  "D367273F42715E1BC88E0B9FE78828E025F9E1B6C7E74B84CDBC71D3FC1712B0",
+                      "SizeBytes":  880
+                  },
+                  {
+                      "RelativePath":  "CHAIN_AUDIT_ATTESTATION.json",
+                      "SHA256":  "4293A5D24B634B4B721EB4B55503EFB488405FC5F4F2977A4AD9C54165935535",
+                      "SizeBytes":  744
+                  },
+                  {
+                      "RelativePath":  "context_snapshot_20260531_0708.txt",
+                      "SHA256":  "909526B1818054BA5BAD7E1AEC9BA5FCD3CFF93EBAB683CB1B71736595DB9918",
+                      "SizeBytes":  262
+                  },
+                  {
+                      "RelativePath":  "DEPLOY_HASH_MANIFEST.json",
+                      "SHA256":  "212B5BBC8E18F87555E9C5FCB1573F25450224E1431F6C55B1B1242E3F7D95AE",
+                      "SizeBytes":  18905
+                  },
+                  {
+                      "RelativePath":  "docker-compose.yml",
+                      "SHA256":  "4B5138CE1F1B80DABAF1B48FAAE723F313D6D3E4DA05375CFE96E0BC4624B9BC",
+                      "SizeBytes":  501
+                  },
+                  {
+                      "RelativePath":  "Dockerfile",
+                      "SHA256":  "010EA7042A225168AB51732C65697AF299A48ED502B548F9E884BEBF8A363219",
+                      "SizeBytes":  144
+                  },
+                  {
+                      "RelativePath":  "EULA.txt",
+                      "SHA256":  "E2FF952DCC0EA328DC93D68C3A369FD8D866105638010B3A18EA73AE658F4C4D",
+                      "SizeBytes":  503
+                  },
+                  {
+                      "RelativePath":  "EVM_MATRIX_LIVE_CHAIN.jsonl",
+                      "SHA256":  "B146CA8F1D1C1E1666A1F085DB632243DF7DEE5C2F4CB7DEDA434845645D125B",
+                      "SizeBytes":  63951
+                  },
+                  {
+                      "RelativePath":  "GENESIS_TRINITY_SEAL.json",
+                      "SHA256":  "7CFF7B99061F04F1651F7926DE6D502D16E23B48CF21782150CEBAE073F864D3",
+                      "SizeBytes":  3630
+                  },
+                  {
+                      "RelativePath":  "intel_dump_001.txt",
+                      "SHA256":  "C2F3920FF44B0DC61E503E6F101E3823F0C053C9C154671ABC1FE5DE32974CBA",
+                      "SizeBytes":  40
+                  },
+                  {
+                      "RelativePath":  "INTERNAL_AUDIT_20260531_0714.txt",
+                      "SHA256":  "318AA4BCD1844202022F624190733B4F07870168902255A63E9A4A84BDFF749D",
+                      "SizeBytes":  47
+                  },
+                  {
+                      "RelativePath":  "KURAMOTO_DUAL_RESONANCE.json",
+                      "SHA256":  "963DAF782C38AA6F6763CA8D3F0B06757961D303BE2A650C9EEE5A1D853F8A8E",
+                      "SizeBytes":  8742
+                  },
+                  {
+                      "RelativePath":  "MARKOV_3N7_EVM_BFT.json",
+                      "SHA256":  "1CAD8B20A81ED8D20C236F33E3651FA8FFA1913AC742F80AA4DD2B886DFC14A8",
+                      "SizeBytes":  14384
+                  },
+                  {
+                      "RelativePath":  "MARKOV_3N7_PRECISION.json",
+                      "SHA256":  "4C9B07198A690B9982BE792E79DC4106E103105CBEC6512D43EBED126E93611D",
+                      "SizeBytes":  9154
+                  },
+                  {
+                      "RelativePath":  "MERKLE_BTREE_ROOT.json",
+                      "SHA256":  "64500B522B592221D443326DC6D71F909A425EA1BB8A02A419F41C39023204DB",
+                      "SizeBytes":  6752
+                  },
+                  {
+                      "RelativePath":  "profile.ps1",
+                      "SHA256":  "21B5B80107124628AB284F1097BC5BBA93E33E4E2BEAEBBA8E181AE71797EB35",
+                      "SizeBytes":  1091
+                  },
+                  {
+                      "RelativePath":  "README.md",
+                      "SHA256":  "AE8076DC95F92DE24A0CF43DF1D9AC7D083068430D4BD5FF7AEC3FA9C8370DE2",
+                      "SizeBytes":  1301
+                  },
+                  {
+                      "RelativePath":  "ROBDOEAI-CORE_Audit.log",
+                      "SHA256":  "1F19329FDCA451697B3ED27517FB3C37A976D626994985073BD3F44A238EB860",
+                      "SizeBytes":  19636
+                  },
+                  {
+                      "RelativePath":  "TERMUX_BRIDGE_SEAL.json",
+                      "SHA256":  "1CE399EA4ED91A377A7B19E1189B8D0612E5D423B4B157B6D2333386A2A115B6",
+                      "SizeBytes":  761
+                  },
+                  {
+                      "RelativePath":  "TRANSACTION_LOG.txt",
+                      "SHA256":  "8F02B62BDA4D077EEEAC58F9627BB3B944AAA5705E85F93FD75D13E92E36D2CB",
+                      "SizeBytes":  79
+                  },
+                  {
+                      "RelativePath":  ".trinity\\TRINITY_WITNESS_LEDGER.jsonl",
+                      "SHA256":  "B3A579B7A115DBCEB6116A729BB8A6E176F24571E17D33F5D99FBB9F3EE8E347",
+                      "SizeBytes":  33395
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030310Z\\AGENCY101_DAG_BTREE_ROOT.json",
+                      "SHA256":  "D367273F42715E1BC88E0B9FE78828E025F9E1B6C7E74B84CDBC71D3FC1712B0",
+                      "SizeBytes":  880
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030310Z\\CHAIN_AUDIT_ATTESTATION.json",
+                      "SHA256":  "A5E6E3EB7930D4AA316CF22FBF612894A08210779E08EF1535F15E7451E11F45",
+                      "SizeBytes":  1179
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030310Z\\EVM_MATRIX_LIVE_CHAIN.jsonl",
+                      "SHA256":  "B146CA8F1D1C1E1666A1F085DB632243DF7DEE5C2F4CB7DEDA434845645D125B",
+                      "SizeBytes":  63951
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030310Z\\TRINITY_WITNESS_LEDGER.jsonl",
+                      "SHA256":  "B3A579B7A115DBCEB6116A729BB8A6E176F24571E17D33F5D99FBB9F3EE8E347",
+                      "SizeBytes":  33395
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030414Z\\AGENCY101_DAG_BTREE_ROOT.json",
+                      "SHA256":  "D367273F42715E1BC88E0B9FE78828E025F9E1B6C7E74B84CDBC71D3FC1712B0",
+                      "SizeBytes":  880
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030414Z\\CHAIN_AUDIT_ATTESTATION.json",
+                      "SHA256":  "9819600B8AD8DD2E12D8435446EA970B1007ADD36A16DDD7516F9CFC06F2C2C3",
+                      "SizeBytes":  744
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030414Z\\EVM_MATRIX_LIVE_CHAIN.jsonl",
+                      "SHA256":  "B146CA8F1D1C1E1666A1F085DB632243DF7DEE5C2F4CB7DEDA434845645D125B",
+                      "SizeBytes":  63951
+                  },
+                  {
+                      "RelativePath":  ".trinity\\backups\\20261210T030414Z\\TRINITY_WITNESS_LEDGER.jsonl",
+                      "SHA256":  "B3A579B7A115DBCEB6116A729BB8A6E176F24571E17D33F5D99FBB9F3EE8E347",
+                      "SizeBytes":  33395
+                  },
+                  {
+                      "RelativePath":  "FORBES_ASSET\\.mesh_lock",
+                      "SHA256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                      "SizeBytes":  0
+                  },
+                  {
+                      "RelativePath":  "FORBES_ASSET\\ASSET_INDEX_001.txt",
+                      "SHA256":  "6CE3464D1DE256FD35B7298BE83205F646640BB89AD26F96296C001766DCDC3F",
+                      "SizeBytes":  143
+                  },
+                  {
+                      "RelativePath":  "internal\\.mesh_lock",
+                      "SHA256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                      "SizeBytes":  0
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\Makefile",
+                      "SHA256":  "60382EC9D9983E7CD8D1585CD8B56AE0C8DE5598A01D26CE7B71139F9B888C6B",
+                      "SizeBytes":  174
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\merkle_audit_kmod.c",
+                      "SHA256":  "ADF82D7C0C99D12984EAF0A0A4E59A6E135585D1FB78EA9BF3A4F74E28D05C8E",
+                      "SizeBytes":  1264
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\merkle_verify.c",
+                      "SHA256":  "7AD375CAB5E7DC462D815A95F3CE54B6B335EBA4E3F58F284D9883A27B0846DA",
+                      "SizeBytes":  535
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\chakra_14_aligned.json",
+                      "SHA256":  "EAA340297DE343D6E1C2A8F67A5C0DC68B3024B6C027C7585B80E1E457351FCF",
+                      "SizeBytes":  13151
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\chon72_arc_progression.json",
+                      "SHA256":  "5FD5139C614590AE93ED77B93F3AA77C310524C18B1B28BD1AB08D9FFB00209B",
+                      "SizeBytes":  23773
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\kaitiaki_wa_box.json",
+                      "SHA256":  "128FCE314E02D39D1FAE56E768FD024DDCC1D9A405401C4F4D03A004D5A8D0E2",
+                      "SizeBytes":  4827
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\ngapuhi_murri_11d_motion_nft.json",
+                      "SHA256":  "577B10921CB0A4EEF33A73B5C9375CBF15AB8D4FFFA2634A5D0E4D92793D62BA",
+                      "SizeBytes":  6923
+                  },
+                  {
+                      "RelativePath":  "node_C_carbon\\sha1296000_light_anchor.json",
+                      "SHA256":  "894297A250041CD78BD95875579CAAC07260A136AC86515539332DB901541B47",
+                      "SizeBytes":  811
+                  },
+                  {
+                      "RelativePath":  "node_H_hydrogen\\run_honc_circulation.ps1",
+                      "SHA256":  "7F426AE6B423758ED0FF6F2F30515C707644E84F682EE180F2326C3ACFE9C1FA",
+                      "SizeBytes":  599
+                  },
+                  {
+                      "RelativePath":  "node_H_hydrogen\\tetra_geometry.json",
+                      "SHA256":  "B9690C3562F6413FB1643A7D3E629D4143D4B9D2CD45F946A6FE321744B68A17",
+                      "SizeBytes":  2359
+                  },
+                  {
+                      "RelativePath":  "node_N_nitrogen\\tenet_yinyang_247.json",
+                      "SHA256":  "6A47597230CEB90DAE087BA80B10C7F3C09D841E3A22DCAB35C2873AEA92C6F0",
+                      "SizeBytes":  3319
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\domain_minting_config.json",
+                      "SHA256":  "CB233801C64D96DF96773C89AFE0867F0C5DD795CB504351B8D46E3B14EBF4D6",
+                      "SizeBytes":  745
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\domain_wallet_quorum_manifest.json",
+                      "SHA256":  "2AE877AA095D46B27D360EA4CC36D8413B0F8FA1198BB9C8E4ED04896B25B5D5",
+                      "SizeBytes":  1288
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\entropoly_r1_14lang_woven.json",
+                      "SHA256":  "3593AFE578D8A2A98D1A5DDB2152780DCFC736332976F3569E2D90CF6C2BC03B",
+                      "SizeBytes":  6839
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\entropoly_r1_doctrine.json",
+                      "SHA256":  "68648131EC8D21A325B4D51430180BEF60A9C66745F83C4BAECEE87C566ED840",
+                      "SizeBytes":  10030
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\erc721_domain_nft_audit.json",
+                      "SHA256":  "B7C6DE490A7A64963756426835983C3ACD38EFA7E3DC1F9A71E465E2137DB0C7",
+                      "SizeBytes":  1155
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\four_arts_elements_zodiac_state.json",
+                      "SHA256":  "74484AA9E40EF943E06761AA416865A3D134633AA9D531CE839C61767FFC79CE",
+                      "SizeBytes":  4021
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\full_genesis_hardhat_inventory.json",
+                      "SHA256":  "3A2BD2646E6AA9F6DF621658D8B5F200226B43B816FA73C0FDC9C37F7494910B",
+                      "SizeBytes":  4742
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\github_repos_digital_assets_audit.json",
+                      "SHA256":  "227811C1CA8EE2F31F1725DA0DA38F7BBA39E6E76AAEA20F80529D599698D0A7",
+                      "SizeBytes":  109354
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\live_rpc_wallet_audit.json",
+                      "SHA256":  "88E896E65E53B3861A8717E7F09FBF7F9719D0FABE9649771267702B179660B1",
+                      "SizeBytes":  91
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\mandelbrot_julia_skymap.json",
+                      "SHA256":  "3ED4840A99751186F3E1B54855F16EB6E961BE2857F5BF838D92D1A6924EE7BB",
+                      "SizeBytes":  3513
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\monolith_quadrant_resonance.wav",
+                      "SHA256":  "29609D6EC2BE644E13FCB48B9D29C170804C8AFF4CC7A1F6538CDF9782340298",
+                      "SizeBytes":  176444
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\multichain_uns_audit.json",
+                      "SHA256":  "9BEABDB3D7DAE254481D4B9135DB3CBDE03C489C86DBDD518207F7CD6FC48159",
+                      "SizeBytes":  91
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\phi_markov_julia_teleport.json",
+                      "SHA256":  "5AAB3628D6C59E4935E40808663ED5D0A2E4D7B9679150123E468D4FA5E2E599",
+                      "SizeBytes":  16243
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\resonance_markov_3n7_state.json",
+                      "SHA256":  "2E5DEB7314D8E52761D13A0DCC5773310FB09A2C3CF3BE6F8BCD9684F7A0E463",
+                      "SizeBytes":  14702
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\robdoe_hardhat_clean_extraction.json",
+                      "SHA256":  "CCBC2006C32015A18F9CD3CC031023E7DEE9DC3A6F58C556234A8280FBB54DB9",
+                      "SizeBytes":  5593
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\sovereign_monolith_block.json",
+                      "SHA256":  "2FAC9441447E338F193123E3210049BA2258D80CAFA5BFB39D64F1C465DE8F30",
+                      "SizeBytes":  3717
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\trinity_witness_genesis_mint.json",
+                      "SHA256":  "72F043FCCE281E7601F31F6AEF10A57CA0C2EC43B8BC09D8710DFD15B0C2E2CF",
+                      "SizeBytes":  1897
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\zha_tron_rhythm_state.json",
+                      "SHA256":  "8A56AC99AEFE42CCC178B0A555191CC5ECE195CDC021224D0F92F44BA97ADEDE",
+                      "SizeBytes":  8814
+                  },
+                  {
+                      "RelativePath":  "renderers\\RenderNft.cs",
+                      "SHA256":  "3845B35F8D517788FE60CBDCF9721686504BEBB7741ACF1CAABB9E83563B32A8",
+                      "SizeBytes":  876
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.go",
+                      "SHA256":  "E483251D7E8B43F72AA23783A31127613456BE449679376101154238235BB02E",
+                      "SizeBytes":  770
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.js",
+                      "SHA256":  "7E90C7FD0044EBFA89DED5927FEEC0531716A51834FC570F4D4A26BCA29674AF",
+                      "SizeBytes":  490
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.ps1",
+                      "SHA256":  "67BFB9D4415480943FDC8FF6EF3F2367D6E59A99A6E330179F623ABA6622ADA5",
+                      "SizeBytes":  368
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.py",
+                      "SHA256":  "A0664A1349420FF60C6139DF4B030DD4FA7F25679519774047C5E5CF5C93723B",
+                      "SizeBytes":  436
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.rs",
+                      "SHA256":  "644E4EB34907F364D998565D714BB8BDF2A25594A9E5DCD9EBEF8A7BE49C38BF",
+                      "SizeBytes":  715
+                  },
+                  {
+                      "RelativePath":  "renderers\\render_nft.sh",
+                      "SHA256":  "15B25B52FCDFA047094A781C8CCC3770A3DA311C650BD4622EAB1A0DCEA0CA72",
+                      "SizeBytes":  360
+                  },
+                  {
+                      "RelativePath":  "ROBDOEAI-CORE\\.mesh_lock",
+                      "SHA256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                      "SizeBytes":  0
+                  },
+                  {
+                      "RelativePath":  "ROBDOEAI-CORE\\Donation_20260531_0726.log",
+                      "SHA256":  "CC630EA6F77FC33229C0CB502A2A2193FD8EBAC73D2AB96E1240D4484CC3ECCE",
+                      "SizeBytes":  182
+                  },
+                  {
+                      "RelativePath":  "ROBDOEAI-CORE\\SessionLog_2026-05-31_055348.txt",
+                      "SHA256":  "30A3AA099BBA9FC62E4B0A85792F02B6FCB472E28CE741DD3D6D68F5D5307C65",
+                      "SizeBytes":  127888
+                  },
+                  {
+                      "RelativePath":  "robdoe_pulse\\AiAgency101_GlobalEntity.log",
+                      "SHA256":  "B9FDEC3696EA4AB83C6C8A12E9C38253A94D50F6660DDC63D1416C2E14E98F13",
+                      "SizeBytes":  271
+                  },
+                  {
+                      "RelativePath":  "robdoe_pulse\\pulse.log",
+                      "SHA256":  "00567E250780A72ADF47FB3A926364B396091EF5FE698AAC862C6D6380E91DDB",
+                      "SizeBytes":  1225
+                  },
+                  {
+                      "RelativePath":  "win_native_src\\MerkleNativeAudit.cs",
+                      "SHA256":  "FF2DDFC6B1CCB3707512E1E4C781C10BE558CCBF83CFB26D2521538854288672",
+                      "SizeBytes":  689
+                  },
+                  {
+                      "RelativePath":  "win_native_src\\MerkleNativeAudit.exe",
+                      "SHA256":  "A2ED21B01D9D8377B67C8543B1D4CFE9563F14E24EA325A291A96667C6DCCE95",
+                      "SizeBytes":  4608
+                  }
+              ]
+}
