@@ -1,8 +1,8 @@
 {
-    "GeneratedUTC":  "2026-12-10T00:09:31.3977494Z",
+    "GeneratedUTC":  "2026-12-10T00:31:14.9757830Z",
     "PackageRoot":  "C:\\SPACE\\deploy_package",
     "Domain":  "aiagency101.xyo",
-    "FileCount":  41,
+    "FileCount":  44,
     "Files":  [
                   {
                       "RelativePath":  ".gitattributes",
@@ -119,6 +119,12 @@
                       "SHA512":  "26545a0e10347adb46dc6e575211431f6c5a26d542705fc148b82fc5a8dbff5d9e4eac77822998f257976cf5ed14e4986bae8be1cea37393696dc68f0d7bfd21"
                   },
                   {
+                      "RelativePath":  "node_O_oxygen\\erc721_domain_nft_audit.json",
+                      "SizeBytes":  1179,
+                      "SHA256":  "1ffb2b1a90d612b139154ff8fc922da66fe751e8385145485d5b5a868153cd80",
+                      "SHA512":  "91497f121eac33ac3322ba7242337dc9d1507eea4ac925b6cbf44fc665e08e04531cd61b46a24dce5e776e8f652fa343ff59d94ed8f82bc3de1f0b7c9d05d03e"
+                  },
+                  {
                       "RelativePath":  "node_O_oxygen\\four_arts_elements_zodiac_state.json",
                       "SizeBytes":  4021,
                       "SHA256":  "74484aa9e40ef943e06761aa416865a3d134633aa9d531ce839c61767ffc79ce",
@@ -137,6 +143,12 @@
                       "SHA512":  "e87f8988dac425f4ed497b77f7d1826e47840b05cc62a43e07abb5a7079bb2e905ff1ff7e9fc94bf227dd1f575d4e9082d9cd260ca4c016978df63c76c5b24b1"
                   },
                   {
+                      "RelativePath":  "node_O_oxygen\\live_rpc_wallet_audit.json",
+                      "SizeBytes":  96,
+                      "SHA256":  "3856c021ebdb70f0f7e08c9900073d2b8402094af1d86391d10ed7e1c0ff5818",
+                      "SHA512":  "9ced9116f2d6934317fb7564a030880e9e7cd0917528475d7cc8a80fa990825c01fc7ef2f6f522046c238e298d1d6f0cc08ca2e2c2d4f3351539583927ccf934"
+                  },
+                  {
                       "RelativePath":  "node_O_oxygen\\mandelbrot_julia_skymap.json",
                       "SizeBytes":  3513,
                       "SHA256":  "3ed4840a99751186f3e1b54855f16eb6e961be2857f5bf838d92d1a6924ee7bb",
@@ -147,6 +159,12 @@
                       "SizeBytes":  176444,
                       "SHA256":  "29609d6ec2be644e13fcb48b9d29c170804c8aff4cc7a1f6538cdf9782340298",
                       "SHA512":  "9a29be70831c6f7a8b0af811b96d6516db552444bd8bd31797fb979861df9504136d6d054be3d0ed221617c56150d0fcfcd1ddd175bddc5e2b541feaca2c3bab"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\multichain_uns_audit.json",
+                      "SizeBytes":  96,
+                      "SHA256":  "9235843995c13d812df056d1b2f5f3b8c21b6e85d5775de88436e38cec701a01",
+                      "SHA512":  "f568e9b2af033ba97bda077507bdb59570dd53bad819db1c0ed2e2d2e6e978c9cabeb69600b9d67df9280956220ba41a2a10aa018f6ba50b85e2de992d20c2fd"
                   },
                   {
                       "RelativePath":  "node_O_oxygen\\phi_markov_julia_teleport.json",
