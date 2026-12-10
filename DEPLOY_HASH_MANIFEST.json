@@ -1,8 +1,15 @@
 {
-    "GeneratedUTC":  "2026-12-09T23:50:37.9314361Z",
+    "GeneratedUTC":  "2026-12-10T00:09:31.3977494Z",
     "PackageRoot":  "C:\\SPACE\\deploy_package",
-    "FileCount":  32,
+    "Domain":  "aiagency101.xyo",
+    "FileCount":  41,
     "Files":  [
+                  {
+                      "RelativePath":  ".gitattributes",
+                      "SizeBytes":  108,
+                      "SHA256":  "a3efd0ca964006a286293b84bcd0ab6848e458ff3af6039b1e4970ebcd7d1cb9",
+                      "SHA512":  "c562cd651ca5513435ee1ec9283992904002493dcdc38000b46c5c90dae94497310e03414148f3444c1a5f5ccf766905d4501a18a650cbae7f012f7be185dc4a"
+                  },
                   {
                       "RelativePath":  "docker-compose.yml",
                       "SizeBytes":  570,
@@ -16,10 +23,40 @@
                       "SHA512":  "13fe1e519f5252462f34199a66131d9849dba0a0eb003b52e869079d83e7fe444f64ab41bdd14bd63e4799901d9635615bd042c1d23875de51f3676a503cbc2c"
                   },
                   {
+                      "RelativePath":  "EULA.txt",
+                      "SizeBytes":  497,
+                      "SHA256":  "3e71e29be1353524e71ab534fb297cba61bf0941971645e9ba98460be212aa6a",
+                      "SHA512":  "3307682679a7207858ca1566409eeb13efdd16486a52f0d379c901303359ee7a8b68773b48db9590789340b5cc00038110683a7bf84fae35d11e2373fc0e7848"
+                  },
+                  {
+                      "RelativePath":  "MERKLE_BTREE_ROOT.json",
+                      "SizeBytes":  6752,
+                      "SHA256":  "64500b522b592221d443326dc6d71f909a425ea1bb8a02a419f41c39023204db",
+                      "SHA512":  "77d485e75d97e5e232911ab922cc435ba7348e1c5eb673d231cccf324e3d1884488c87608d249fb1e472b5e9dab25daf0e3824b371cb30af6f5b49129d8fc3b5"
+                  },
+                  {
                       "RelativePath":  "profile.ps1",
                       "SizeBytes":  7188,
                       "SHA256":  "2e540955533e961481605d8ccefc4d81fd9054ba1330ca432fdb27059f814ce7",
                       "SHA512":  "e495b7f9fd30ad55e91602c67c52cf4899bb9457ea4ffee716f567a5021ab8bb7989867d73e3749ceccbae3ccb730081abacc14cfc1332e245c4b0f417503539"
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\Makefile",
+                      "SizeBytes":  167,
+                      "SHA256":  "c7d27ca70c87bbf91bc5ec12ea09cdc8ac42b58672675b2d8bc405e5e88a91d7",
+                      "SHA512":  "530de4f91775495e5aae678e97857eb2184092060ba15a7da5fe8fc0340e57a86ba38be6e967dbd83c8c7a03d724295a67592e5398dfb165e8ca99ea337b963b"
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\merkle_audit_kmod.c",
+                      "SizeBytes":  1224,
+                      "SHA256":  "e200d1560f365cbe03c354566e76de8f70c70c8b2a830bf53310972f965b50e2",
+                      "SHA512":  "058dee1fd0c056e8a72e76ac434e03966bec5cee84027e4b6b2063cd2219d45521da941b5439d39723914cf21d9779da7bc60a8c6fb245696c184d3bf0443831"
+                  },
+                  {
+                      "RelativePath":  "kernel_src\\merkle_verify.c",
+                      "SizeBytes":  521,
+                      "SHA256":  "d1c30a11cc4fb1d2b62f4f008e62b21718058c5fb43926ff9f679f7c9b7549d0",
+                      "SHA512":  "f6d11941ad0925b42001faa31f09f77ba690278b3d7217f50034941c40e2f677b634aac5a249600d9c2417911c2b5b27d86d3b09637a19d4dda00f821f10b8ad"
                   },
                   {
                       "RelativePath":  "node_C_carbon\\chakra_14_aligned.json",
@@ -56,6 +93,12 @@
                       "SizeBytes":  3319,
                       "SHA256":  "6a47597230ceb90dae087ba80b10c7f3c09d841e3a22dcab35c2873aea92c6f0",
                       "SHA512":  "727bda63bb3da3b4d109303a740fdfb82aae5dfd5d94f82aed2817ae7e5f0126776458e2da4e6165d6605ceb82ee72f0486ab21fdb9becf5f714d3cfd3cbce80"
+                  },
+                  {
+                      "RelativePath":  "node_O_oxygen\\domain_minting_config.json",
+                      "SizeBytes":  745,
+                      "SHA256":  "cb233801c64d96df96773c89afe0867f0c5dd795cb504351b8d46e3b14ebf4d6",
+                      "SHA512":  "5b0659baf56733f520ced4e9582106e5ffd61eb7c9b9e7aeea5cdb68f58a26c5a44d48f22105108267f1827aecbbdaf53c1bd3c1d059eb730f2a70fe27c972e9"
                   },
                   {
                       "RelativePath":  "node_O_oxygen\\domain_wallet_quorum_manifest.json",
@@ -194,6 +237,18 @@
                       "SizeBytes":  423,
                       "SHA256":  "54e38377e10c426ab3a488c00835068d16610c122b061e082a35ae6bcc6f6a86",
                       "SHA512":  "c857b3d1bb61e299b3f769e844dc14a3d030cd18dceed88a1b7cb092458f8e70de29b47690863c9d2951cd2137f947d09c32a47a9336477b4fc93fb7d7236f4a"
+                  },
+                  {
+                      "RelativePath":  "win_native_src\\MerkleNativeAudit.cs",
+                      "SizeBytes":  671,
+                      "SHA256":  "ca9cc373882d11982a78b45b864ca9c43e23fb1f40960b6a4d748ca4837d9a46",
+                      "SHA512":  "db205d476f018c965eaddf48e36a0e1dfb504ef1eb5d65e84903e0c52439f11c8e083afe1e8d139555e4e1663d4b4dc025137cbd29d51f75160b07f8d854b6dc"
+                  },
+                  {
+                      "RelativePath":  "win_native_src\\MerkleNativeAudit.exe",
+                      "SizeBytes":  4608,
+                      "SHA256":  "a2ed21b01d9d8377b67c8543b1d4cfe9563f14e24ea325a291a96667c6dcce95",
+                      "SHA512":  "be87736b1c4eb0719b573711078a36e349d10241c345690999b9a734f0eae1050dfa62e3c678321e8ae4fe24ef563afdcb73cbd778c4bc22379cb0b9ecfe6f95"
                   }
               ]
 }
