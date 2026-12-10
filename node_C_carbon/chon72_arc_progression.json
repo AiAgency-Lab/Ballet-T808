@@ -1,0 +1,512 @@
+{
+    "GeneratedUTC":  "2026-12-10T00:47:34.4627179Z",
+    "CircleArcSec":  1296000,
+    "StepDelta":  18072.052,
+    "TotalSteps":  72,
+    "Records":  [
+                    {
+                        "Step":  1,
+                        "HexOffset":  "0x0168",
+                        "ArcSec":  18072.052,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "6843a5380464ef896d756fce2723b8b8e23384d9188531e3b29d71b8016df241"
+                    },
+                    {
+                        "Step":  2,
+                        "HexOffset":  "0x02D0",
+                        "ArcSec":  36144.104,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "97c7c05c34347d97b490f7b5e334ef0763ee007306c298dab9e35e422ae37f51"
+                    },
+                    {
+                        "Step":  3,
+                        "HexOffset":  "0x0438",
+                        "ArcSec":  54216.156,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "8fdb7d2653dec92ae6eb049b6932fa91fd05f0f198f724d82e910bcd57f9eb7f"
+                    },
+                    {
+                        "Step":  4,
+                        "HexOffset":  "0x05A0",
+                        "ArcSec":  72288.208,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "f32dd8d74d7f9853a3ba22160492c403f0c2c502f69ca67d54fbf257f2d27adb"
+                    },
+                    {
+                        "Step":  5,
+                        "HexOffset":  "0x0708",
+                        "ArcSec":  90360.26,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "096ef7454863fd2fa684a63f618d84630fc25debef33318b6fc2da2d912bf2b3"
+                    },
+                    {
+                        "Step":  6,
+                        "HexOffset":  "0x0870",
+                        "ArcSec":  108432.312,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "1a4e6452e5024caa9e5506cb951bbd0693d1d4915c9a4a613bbf733da83773d3"
+                    },
+                    {
+                        "Step":  7,
+                        "HexOffset":  "0x09D8",
+                        "ArcSec":  126504.364,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "9244209d8f2eb08f4962a0501d9258dbb31a37c7ac199e54fae46ce67cacac38"
+                    },
+                    {
+                        "Step":  8,
+                        "HexOffset":  "0x0B40",
+                        "ArcSec":  144576.416,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "4e3728a763c4a4591a2cdf16d5cfba675d2daed1b3afa1a1c9fe6469db28ea38"
+                    },
+                    {
+                        "Step":  9,
+                        "HexOffset":  "0x0CA8",
+                        "ArcSec":  162648.468,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "ab71c3dabf7b591b1e12a49fe34514a515618608df68ba477623fb2fb24761f0"
+                    },
+                    {
+                        "Step":  10,
+                        "HexOffset":  "0x0E10",
+                        "ArcSec":  180720.52,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "823ff1361567fb669353109cbeef85ac2a518f5b02893f869625a685652bd1d1"
+                    },
+                    {
+                        "Step":  11,
+                        "HexOffset":  "0x0F78",
+                        "ArcSec":  198792.572,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "f8984f1f5d79e3b35b3bd9a54e4b6e5724cc99b89a3a5652696f6948456b0817"
+                    },
+                    {
+                        "Step":  12,
+                        "HexOffset":  "0x10E0",
+                        "ArcSec":  216864.624,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "4ee672603fc6ebd99408d82b98aa8740bd5bbb6561360209e99fd428bd74ed4b"
+                    },
+                    {
+                        "Step":  13,
+                        "HexOffset":  "0x1248",
+                        "ArcSec":  234936.676,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "204066548dd2bb8377c54b9ee87bb4486fa6b182b171a67098c318ba2360b6c7"
+                    },
+                    {
+                        "Step":  14,
+                        "HexOffset":  "0x13B0",
+                        "ArcSec":  253008.728,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "98869a5b10d054451dfe37d8f29f7418aade7c124c732b1fe2de27e89baf3465"
+                    },
+                    {
+                        "Step":  15,
+                        "HexOffset":  "0x1518",
+                        "ArcSec":  271080.78,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "984d34e2ca331604aed11b24e43008c6da6dd6e85b142b9e42d63b41fc4ae773"
+                    },
+                    {
+                        "Step":  16,
+                        "HexOffset":  "0x1680",
+                        "ArcSec":  289152.832,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "09b1e0ec5ae30d3f9c030bdbc9cf9e10c3bc9eb54e1cec56ee5bd2270e33077b"
+                    },
+                    {
+                        "Step":  17,
+                        "HexOffset":  "0x17E8",
+                        "ArcSec":  307224.884,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "6848de738217b84c77f3c67c6d00831144802954ace54154c36373c2a8780c56"
+                    },
+                    {
+                        "Step":  18,
+                        "HexOffset":  "0x1950",
+                        "ArcSec":  325296.936,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "2fdfe0651cd6b77a35bc11ea4ea5a8af4b4fbfae80f07b72393148403863c203"
+                    },
+                    {
+                        "Step":  19,
+                        "HexOffset":  "0x1AB8",
+                        "ArcSec":  343368.988,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "a47d14ad3a5a2fd7e5c5925ffd5c8bc134f12f43b777e4ad89f769a6119bd61a"
+                    },
+                    {
+                        "Step":  20,
+                        "HexOffset":  "0x1C20",
+                        "ArcSec":  361441.04,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "a2a80931f0c8de5ea961bb7feb1d81d2b83aff70c71de0838beec8789ac608e3"
+                    },
+                    {
+                        "Step":  21,
+                        "HexOffset":  "0x1D88",
+                        "ArcSec":  379513.092,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "10dfe28cee1d377d8431d2c3713f836a84c712422c856006b04d57f4d75fcdc7"
+                    },
+                    {
+                        "Step":  22,
+                        "HexOffset":  "0x1EF0",
+                        "ArcSec":  397585.144,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "6fe20b933d2f6b1f8092e47fe9ae81fc99cc2c9a71b6f410c5859e0fb9f8e7a5"
+                    },
+                    {
+                        "Step":  23,
+                        "HexOffset":  "0x2058",
+                        "ArcSec":  415657.196,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "a8cd0dc4a2c60e229e828c2e0f194cb378afd08a56e01ab5dd67257216d50ece"
+                    },
+                    {
+                        "Step":  24,
+                        "HexOffset":  "0x21C0",
+                        "ArcSec":  433729.248,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "c2e883b5772c5a6ad0248bcd4d5bc6c87f7532109006c1e1f329016c3765ae99"
+                    },
+                    {
+                        "Step":  25,
+                        "HexOffset":  "0x2328",
+                        "ArcSec":  451801.3,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "f234baa3e051262d5cf6b493ac30a7725fcf3729dd07e522ed7b3b4ecbe73b9b"
+                    },
+                    {
+                        "Step":  26,
+                        "HexOffset":  "0x2490",
+                        "ArcSec":  469873.352,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "1179ec95158a54664133a5f46951eaaf78d184fca1d6c31aac1379d72b3ea825"
+                    },
+                    {
+                        "Step":  27,
+                        "HexOffset":  "0x25F8",
+                        "ArcSec":  487945.404,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "c20ca520a080d9773533aa53c3a8ecdcb00f68ef33655e67933537252f50162e"
+                    },
+                    {
+                        "Step":  28,
+                        "HexOffset":  "0x2760",
+                        "ArcSec":  506017.456,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "dc18fef3c1b18c7df9ad65c91600cfb328f259409737b495a855a43ae8c1780e"
+                    },
+                    {
+                        "Step":  29,
+                        "HexOffset":  "0x28C8",
+                        "ArcSec":  524089.508,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "209c6dc25efaec2fb62dcef19229d89200b94b6b0d52ff5772907a3a1d9a6d4f"
+                    },
+                    {
+                        "Step":  30,
+                        "HexOffset":  "0x2A30",
+                        "ArcSec":  542161.56,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "a1e80fc75510e98523aff4f83d3b04c96d7a9d6913f015da69d3ee01ace177a9"
+                    },
+                    {
+                        "Step":  31,
+                        "HexOffset":  "0x2B98",
+                        "ArcSec":  560233.612,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "ce5d06aabe9eb020549d70f734c9e1167cb931a1b9220889ee685189d513cdb4"
+                    },
+                    {
+                        "Step":  32,
+                        "HexOffset":  "0x2D00",
+                        "ArcSec":  578305.664,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "12c793e6cce563e2287f7e39a2934a96e41a36235cde2f27a4046e7426f79f3e"
+                    },
+                    {
+                        "Step":  33,
+                        "HexOffset":  "0x2E68",
+                        "ArcSec":  596377.716,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "e6814d5f244a18d658721745b770b01dac22a08108334e8be0139c8b58e45424"
+                    },
+                    {
+                        "Step":  34,
+                        "HexOffset":  "0x2FD0",
+                        "ArcSec":  614449.768,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "d3ff1fa21f10edf103bbfe0c66d23985b23fc99f04ac20b731a7494aaa81abdb"
+                    },
+                    {
+                        "Step":  35,
+                        "HexOffset":  "0x3138",
+                        "ArcSec":  632521.82,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "e0c0875538ac936fd1ad03b765a82d02da74df9f6995eeaf2565ff1141849d0a"
+                    },
+                    {
+                        "Step":  36,
+                        "HexOffset":  "0x32A0",
+                        "ArcSec":  650593.872,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "234784daa0517df6bbd4145be0e3e2786992fd788f0e9abf108147509c7790a3"
+                    },
+                    {
+                        "Step":  37,
+                        "HexOffset":  "0x3408",
+                        "ArcSec":  668665.924,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "7e320120d26a385638abe42af5a7e0d34ded23103a3ac2ab8cd7fb1500dabaf1"
+                    },
+                    {
+                        "Step":  38,
+                        "HexOffset":  "0x3570",
+                        "ArcSec":  686737.976,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "293bdd956f9630f66c9bb48ca1249100bb68f30b668ceec8dfb79a13a0f162e5"
+                    },
+                    {
+                        "Step":  39,
+                        "HexOffset":  "0x36D8",
+                        "ArcSec":  704810.028,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "870a9c7b8f23daca78f0f72bec2d742bee9d137e91c9514b5855f8471d7b7b41"
+                    },
+                    {
+                        "Step":  40,
+                        "HexOffset":  "0x3840",
+                        "ArcSec":  722882.08,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "a3e37db385544eed3fb5e4847e4c734b3cd513181f192603d892c2dc5d5d40d4"
+                    },
+                    {
+                        "Step":  41,
+                        "HexOffset":  "0x39A8",
+                        "ArcSec":  740954.132,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "8e349b122c1070bd3b7c6f581cc8b4c0a08fc4795ce374ca79d42e40e951de71"
+                    },
+                    {
+                        "Step":  42,
+                        "HexOffset":  "0x3B10",
+                        "ArcSec":  759026.184,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "df8287a46be8c033f4691c542104cc1bd6c91651367e302d7431d49f6313c7c6"
+                    },
+                    {
+                        "Step":  43,
+                        "HexOffset":  "0x3C78",
+                        "ArcSec":  777098.236,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "9748e899db5611afa5d6c7582010897ae97c1e97c72359a9904e1f2c61e2a84f"
+                    },
+                    {
+                        "Step":  44,
+                        "HexOffset":  "0x3DE0",
+                        "ArcSec":  795170.288,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "718ffd0874e125a0b3c616c77212650ae3f53031cb354aa34b5e4f68ae09714f"
+                    },
+                    {
+                        "Step":  45,
+                        "HexOffset":  "0x3F48",
+                        "ArcSec":  813242.34,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "d7da13686dc727e956bff19130c59ef6eb3f361e50f91839f53b8f5ee2ef2944"
+                    },
+                    {
+                        "Step":  46,
+                        "HexOffset":  "0x40B0",
+                        "ArcSec":  831314.392,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "a4ec261651f41eb390ab1813753ab8c5ea740a14920dd0c8e903636b0ad1d31c"
+                    },
+                    {
+                        "Step":  47,
+                        "HexOffset":  "0x4218",
+                        "ArcSec":  849386.444,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "46586327dbc1e591288e524da5f88c1f8522f302000084b7fab6aa8f4591c062"
+                    },
+                    {
+                        "Step":  48,
+                        "HexOffset":  "0x4380",
+                        "ArcSec":  867458.496,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "4d9cdc67e67a73f1c1ea795cfa960e29aefdde6209e3b43114a4f25d2ecc5d5d"
+                    },
+                    {
+                        "Step":  49,
+                        "HexOffset":  "0x44E8",
+                        "ArcSec":  885530.548,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "95443dff3e6d916eff5b01ebd6eebd8fd1f01a6210a9b02ec2112fe7cd77bf30"
+                    },
+                    {
+                        "Step":  50,
+                        "HexOffset":  "0x4650",
+                        "ArcSec":  903602.6,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "22520ef51053efc70a2de33c0a0d2df9a2af55530f38aeaec837e36333775d8f"
+                    },
+                    {
+                        "Step":  51,
+                        "HexOffset":  "0x47B8",
+                        "ArcSec":  921674.652,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "7483d7cda94b2fba9acd11ce24ca6928a292cb783d6680c9a448d5d20c3a7b88"
+                    },
+                    {
+                        "Step":  52,
+                        "HexOffset":  "0x4920",
+                        "ArcSec":  939746.704,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "8b231e3fdc962016a54692d360c16cde5700255e16c22e0a1d709bb432747099"
+                    },
+                    {
+                        "Step":  53,
+                        "HexOffset":  "0x4A88",
+                        "ArcSec":  957818.756,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "0cc4bea2f4e327c3d74d0e8232f95e12d6b6ef67640c9848a9ce2451f1fe1a48"
+                    },
+                    {
+                        "Step":  54,
+                        "HexOffset":  "0x4BF0",
+                        "ArcSec":  975890.808,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "a14c46a8161b2d62a81e6e6eac84c4f34b01434b88a054aaf3db097724bf4c9b"
+                    },
+                    {
+                        "Step":  55,
+                        "HexOffset":  "0x4D58",
+                        "ArcSec":  993962.86,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "e8f2647ca060314b74baf22f7ac5ebeb69ba810b6782fdc723ce09a7368ea0bf"
+                    },
+                    {
+                        "Step":  56,
+                        "HexOffset":  "0x4EC0",
+                        "ArcSec":  1012034.912,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "741814255613f84035e8d1fdf2fe4f2b84ae6c03b3e577c8edefd0b9005253c7"
+                    },
+                    {
+                        "Step":  57,
+                        "HexOffset":  "0x5028",
+                        "ArcSec":  1030106.964,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "ff73cc72742131a4f2aca31765a42a0363537fdaa144640486deba3d20497cbf"
+                    },
+                    {
+                        "Step":  58,
+                        "HexOffset":  "0x5190",
+                        "ArcSec":  1048179.016,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "4df86259906adc90b0381e0423e61c08c045cbca70df453d89093e6e5b01558f"
+                    },
+                    {
+                        "Step":  59,
+                        "HexOffset":  "0x52F8",
+                        "ArcSec":  1066251.068,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "be6e22ca40df5d1ec68ad1a3e63fbf614abdd092467e7f1cbbc312d4085ab717"
+                    },
+                    {
+                        "Step":  60,
+                        "HexOffset":  "0x5460",
+                        "ArcSec":  1084323.12,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "7d5501425dc6f994be89e358f75da3feba322f5babcf72c74c17f38d0e10359e"
+                    },
+                    {
+                        "Step":  61,
+                        "HexOffset":  "0x55C8",
+                        "ArcSec":  1102395.172,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "9bd69e8046f303b46b45b709693e29c93328066a03a90132d2819f1285d980a0"
+                    },
+                    {
+                        "Step":  62,
+                        "HexOffset":  "0x5730",
+                        "ArcSec":  1120467.224,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "8014d6a24dd0f1b8f9bc0158169114fa2b7cd26f4936072a46606ac8e104de33"
+                    },
+                    {
+                        "Step":  63,
+                        "HexOffset":  "0x5898",
+                        "ArcSec":  1138539.276,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "36176611482a75b2d2b9394ba3955189d4a6e1813548fa9dcdca7cb1a0edcd07"
+                    },
+                    {
+                        "Step":  64,
+                        "HexOffset":  "0x5A00",
+                        "ArcSec":  1156611.328,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "1d4257bd8fc252db693742be6435b55056e43c51bdd414530a596d52ed575cec"
+                    },
+                    {
+                        "Step":  65,
+                        "HexOffset":  "0x5B68",
+                        "ArcSec":  1174683.38,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "023b6c6e7ecb25776858a976ce426f0be495fbd6415ee3588e1f5bc5e6fae080"
+                    },
+                    {
+                        "Step":  66,
+                        "HexOffset":  "0x5CD0",
+                        "ArcSec":  1192755.432,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "f0374f75ae243e3b06550dd84b8298e70948567d1fe948d873aa758a63e9010f"
+                    },
+                    {
+                        "Step":  67,
+                        "HexOffset":  "0x5E38",
+                        "ArcSec":  1210827.484,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "b5e7ff100d35ee75ca327387b1b4688f55b052b81f79efbed605250ddd35a67e"
+                    },
+                    {
+                        "Step":  68,
+                        "HexOffset":  "0x5FA0",
+                        "ArcSec":  1228899.536,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "bce2aa344a813e85a4ad1cac495318e05b077451e70f91de0755de0956aad84e"
+                    },
+                    {
+                        "Step":  69,
+                        "HexOffset":  "0x6108",
+                        "ArcSec":  1246971.588,
+                        "Element":  "C_Carbon",
+                        "Sha256":  "ba99d56951558be045b6a1e9ff0e056f18eb5307ad93781a87df3c2f5e32dee5"
+                    },
+                    {
+                        "Step":  70,
+                        "HexOffset":  "0x6270",
+                        "ArcSec":  1265043.64,
+                        "Element":  "H_Hydrogen",
+                        "Sha256":  "545824f1fb8ac50d2572478e0239e8eef95266bad8abcdc0266070a5e0fcca3d"
+                    },
+                    {
+                        "Step":  71,
+                        "HexOffset":  "0x63D8",
+                        "ArcSec":  1283115.692,
+                        "Element":  "O_Oxygen",
+                        "Sha256":  "fdf233eeeca6e10b90e398b55c7e6cee58f0e9579a45a78fc9913195a26f9627"
+                    },
+                    {
+                        "Step":  72,
+                        "HexOffset":  "0x6540",
+                        "ArcSec":  5187.744,
+                        "Element":  "N_Nitrogen",
+                        "Sha256":  "d018352cc8ae310fbf6ce7d7866a5ed072de8fe3785d692d2034d90c14f1c1ad"
+                    }
+                ]
+}
