@@ -1,5 +1,5 @@
-﻿services:
-  chromatic-firewall-node:
+services:
+  t800-core-node:
     build:
       context: .
       dockerfile: Dockerfile
@@ -9,12 +9,12 @@
     tty: true
     environment:
       - NODE_ENV=production
-      - CORE_IDENTITY=EMU_KANGAROO_INTERLOCK
-      - CORE_VIRTUALIZATION=HYPER_V_NATIVE
+      - OPERATOR_SIGNATURE=DIAMOND_STATE
+      - VIRTUALIZATION_LAYER=HYPER_V_NESTED
     extra_hosts:
       - "host.docker.internal:host-gateway"
     volumes:
-      - "C:\\SPACE:/workspace"
-      - "C:\\SPACE\\deploy_package\\node_C_carbon:/workspace/absorbed_chromatic_stream"
+      - C:\SPACE:/workspace
+      - C:\SPACE\deploy_package\node_C_carbon:/workspace/absorbed_carbon_stream
     ports:
       - "7777:7777"
