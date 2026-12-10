@@ -3,14 +3,13 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: robdoe_sovereign_authority_node
+    container_name: robdoe_core_node
     restart: unless-stopped
     stdin_open: true
     tty: true
     environment:
       - NODE_ENV=production
       - OPERATOR_SIGNATURE=DIAMOND_STATE
-      - VIRTUALIZATION_LAYER=HYPER_V_NESTED
     extra_hosts:
       - "host.docker.internal:host-gateway"
     volumes:

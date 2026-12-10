@@ -1,13 +1,12 @@
-param([int]$MaxTicks = 20)
+param([int]$MaxCycles = 20)
 $carbonNode = "C:\SPACE\deploy_package\node_C_carbon"
-Write-Host "[DIAMOND STATE]: Virtual bridge running $MaxTicks ticks on 40MHz matrix..." -ForegroundColor Cyan
+if (-not (Test-Path $carbonNode)) { [void](New-Item -ItemType Directory -Path $carbonNode -Force) }
+$targetFile = Join-Path $carbonNode "latest_pulse.raw"
 
-for ($t = 1; $t -le $MaxTicks; $t++) {
-    $timestamp  = (Get-Date -Format "yyyyMMdd_HHmmss_fff")
-    $fileName   = "packet_$timestamp.raw"
-    $targetFile = Join-Path $carbonNode $fileName
-
-    "DIAMOND_STATE_CORE_UNCRUSHABLE_PULSE_TICK_$t" | Out-File -FilePath $targetFile -Encoding ascii -Force
-    Write-Host "[TICK $t/$MaxTicks]: Circulation passed via Carbon Lymph Node." -ForegroundColor Green
-    Start-Sleep -Milliseconds 50
+for ($c = 1; $c -le $MaxCycles; $c++) {
+    $timestamp = Get-Date -Format "yyyyMMdd_HHmmss_fff"
+    $record    = "CYCLE:$c|UTC:$timestamp|STATUS:ACTIVE"
+    [System.IO.File]::WriteAllText($targetFile, $record, [System.Text.Encoding]::ASCII)
+    Write-Host "[52ms TICK $c/$MaxCycles]: $record" -ForegroundColor Green
+    Start-Sleep -Milliseconds 52
 }

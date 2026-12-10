@@ -1,14 +1,14 @@
-# --- Diamond State Sovereign Execution Surface -------------------------
+# --- Workspace Execution Helpers -----------------------------------------
 $PulseDir = "C:\SPACE\deploy_package\robdoe_pulse"
-if (-not (Test-Path $PulseDir)) { New-Item -ItemType Directory -Path $PulseDir -Force | Out-Null }
+if (-not (Test-Path $PulseDir)) { [void](New-Item -ItemType Directory -Path $PulseDir -Force) }
 
 $PulseFile = Join-Path $PulseDir "pulse.log"
-if (-not (Test-Path $PulseFile)) { New-Item -ItemType File -Path $PulseFile | Out-Null }
+if (-not (Test-Path $PulseFile)) { [void](New-Item -ItemType File -Path $PulseFile -Force) }
 
 function Write-RobWitness {
     param([string]$Tag, [string]$Energy, [string]$Element)
     $stamp = Get-Date -Format "yyyy-MM-dd HH:mm:ss.fff"
-    $line  = "[$stamp][$Tag][$Energy][$Element] DIAMOND-STATE-WITNESS"
+    $line  = "[$stamp][$Tag][$Energy][$Element] STATE-WITNESS"
     Add-Content -Path $PulseFile -Value $line
     Write-Host ">>> $line" -ForegroundColor Yellow
 }
