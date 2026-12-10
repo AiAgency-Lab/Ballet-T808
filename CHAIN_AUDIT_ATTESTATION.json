@@ -1,0 +1,14 @@
+{
+    "GeneratedUtc":  "2026-12-10T03:03:10.3159447Z",
+    "AgencyDomain":  "agency101.xyo",
+    "RouteEndpoint":  "robdoe.x -\u003e 34.68.218.70:443",
+    "BackupSnapshot":  "C:\\SPACE\\deploy_package\\.trinity\\backups\\20261210T030310Z",
+    "AllChainsValid":  true,
+    "ChainRecords":  76,
+    "ChainHeadHash":  "6d8867e557d0077fbabd2a887f50efd53626670b84d54f822d1307161299090d",
+    "WitnessRecords":  79,
+    "WitnessHeadHash":  "67c1ddee04ae9d7e0bad06a9ffbbf5d99d11aeed1b280e92c626b199e1b8fb26",
+    "ComplexMathDigest":  "3bae33380116fe9ac5d65af97d29c4d34e6c2deb9057a99beb7872ec1f749177",
+    "BftQuorum":  "BFT_COMMIT (3/4)",
+    "AttestationDigest":  "bead60ad6ecff7271432e02c9e52cbf05b3c8abc560103cd28c9951a303efc60"
+}

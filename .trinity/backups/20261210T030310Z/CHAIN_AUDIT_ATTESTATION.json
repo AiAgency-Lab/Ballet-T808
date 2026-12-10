@@ -1,0 +1,23 @@
+{
+    "GeneratedUtc":  "2026-12-10T03:02:04.3143312Z",
+    "AgencyDomain":  "agency101.xyo",
+    "RouteEndpoint":  "robdoe.x -\u003e 34.68.218.70:443",
+    "AllChainsValid":  true,
+    "ChainLedger":  {
+                        "Path":  "C:\\SPACE\\deploy_package\\EVM_MATRIX_LIVE_CHAIN.jsonl",
+                        "Exists":  true,
+                        "RecordCount":  76,
+                        "ChainValid":  true,
+                        "LatestDigest":  "6d8867e557d0077fbabd2a887f50efd53626670b84d54f822d1307161299090d",
+                        "StatusReason":  "VERIFIED"
+                    },
+    "WitnessLedger":  {
+                          "Path":  "C:\\SPACE\\deploy_package\\.trinity\\TRINITY_WITNESS_LEDGER.jsonl",
+                          "Exists":  true,
+                          "RecordCount":  79,
+                          "ChainValid":  true,
+                          "LatestDigest":  "67c1ddee04ae9d7e0bad06a9ffbbf5d99d11aeed1b280e92c626b199e1b8fb26",
+                          "StatusReason":  "VERIFIED"
+                      },
+    "AttestationDigest":  "a21f153e1d5e9303b788f4635a095a232b3ffd652bbd482340ac6a8885b53c87"
+}

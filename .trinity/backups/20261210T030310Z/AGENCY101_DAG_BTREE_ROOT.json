@@ -1,0 +1,15 @@
+{
+    "TimestampUtc":  "2026-12-10T02:58:13.5632292Z",
+    "AgencyDomain":  "agency101.xyo",
+    "BranchOrder":  4,
+    "SortedKeyCount":  9,
+    "DagNodes":  {
+                     "lineage_node":  "f62ef453217888725cca64aae6627dab0f41ef80a3f73509d5e6eed6e8392ebf",
+                     "crawl_node":  "28e5670252e01e8a30ea721fb505575f5048b043b601493c709438e302ed5b1a",
+                     "chain_node":  "829a5c339ad8c7880f9cb6482ffd335c55fe068140139bbc73f065a458737193",
+                     "witness_node":  "f130c65db06e5a128e34eedf94a2f3d27e08a2f9532ab4259eee1c58bf323d8d"
+                 },
+    "MerkleDagRoot":  "086cf7385b608ebd72d6a39f2db4b06ac1abe5d73a307d7a0d08e657666ee9c7",
+    "BTreeRoot":  "ec491c973874aaeeff2946550ff9fe417bf05f5a497e11fac907e4c1332b5198",
+    "CombinedRoot":  "65d84a5fd93f99e237b8becab82248cb9c5dacfbcbd4873f9081df86abf7f06c"
+}
