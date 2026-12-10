@@ -1,0 +1,17 @@
+﻿{
+    "timestamp_utc":  "2026-12-10T09:33:33Z",
+    "workspace_path":  "C:\\SPACE\\deploy_package",
+    "git_branch":  "main",
+    "git_head":  "02f8b5158df9022bd9056f0e5ad15e624ef58672",
+    "commit_count":  34,
+    "genesis_anchor":  "0xe14f9a8d",
+    "indexed_files":  81,
+    "merkle_depth":  7,
+    "merkle_dag_root":  "3d5c9f068dc73429e82ab54da4dbc3836bbca20de384783a18fdb90a32e3b2a0",
+    "previous_dag_root":  "",
+    "state_changed":  true,
+    "sha512_seal":  "0eee0b180ecd36a89285f13c0ad91a02bd338afd1f0c9852b54d8a659cff392209169795d14d73554a2d340acd28da41f2d7708a2019d3950b5db16740a978e7",
+    "prime_invariant":  "-299231310",
+    "git_tag":  "SEAL-DAG-v34.-299231310",
+    "attestation_note":  "Local cryptographic digest only; not an official regulatory or government seal."
+}
